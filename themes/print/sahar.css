@@ -1,0 +1,25 @@
+
+@page{
+    margin: 0cm;}
+
+article {
+       position: fixed ; top: 40px;
+       margin: 150px;
+       text-align: right;
+      direction: rtl;}
+a{display: none;}
+
+
+#themes{
+    display: none;
+}
+
+body { 
+    background-image: url("../../articles/sahar/assets/images/arbre.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+
+}

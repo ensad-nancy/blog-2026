@@ -73,7 +73,7 @@ $mdContent = preg_replace(
             <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
                 onChange="changeTheme()" checked />
             <label for="theme-<?= $studentSlug ?>">
-                <?= ucfirst($studentSlug) ?>
+                <?= htmlspecialchars($student) ?>
             </label>
         </div>
         <?php endforeach; ?>
