@@ -431,3 +431,17 @@ main > a:not(:has(.thumb)) h3 {
         font-size: 24px;
     }
 }
+
+    main h3 {
+        font-size: 24px;
+    }
+
+
+
+/* Print layout */
+
+@media print {
+
+    /* Hier kommt der gesamte neue Code rein */
+
+}
