@@ -39,7 +39,7 @@ date: 2026-10-05
 <br>Ignorer
 <br>Extrait d’un film partie 1, parties 2,3,4 et 5, un chat a peur de l’eau, 3 morts dans une école américaine, un ancien ami fais une vidéo sur toi.
 <br>Pause
-<br>Un chanteur indépendant essaie de se faire connaitre, un politicien est antisémite, personne ne semble choqué dans les commentaires, quelqu’un lit un poème, des lycéens dansent sur un son à la mode, des lycéens se battent pour de meilleurs conditions de travail, conseils pour arrêter de scroller à l’infini, un chaton dans un panier
+<br>Un chanteur indépendant essaie de se faire connaitre, un politicien est antisémite, personne ne semble choqué dans les commentaires, quelqu’un lit un poème, des lycéens dansent sur un son à la mode, des lycéens se battent pour de meilleures conditions de travail, conseils pour arrêter de scroller à l’infini, un chaton dans un panier
 
 2h00, Google, combien de temps avant que le valium agisse ?
 <br>Instagram, Nouveau message : c’est vraiment pas cool de faire ça
