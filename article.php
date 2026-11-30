@@ -1,6 +1,16 @@
 <?php
 $base = "articles";
 
+$renameContent = file_get_contents(__DIR__ . "/rename.json");
+$renames = json_decode($renameContent, true, 512, JSON_THROW_ON_ERROR);
+
+function getPseudoAndThemeName(array $renames, string $student, string $field): string{
+    $studentNames = $renames[$student];
+
+    $newName = $studentNames[$field] ?? null;
+    return is_string($newName) && $newName !== "" ? $newName : $student;
+}
+
 // Ne garder que les dossiers dans "articles"
 $students = array_filter(array_diff(scandir($base), [".", ".."]), function ($item) use ($base) {
     return is_dir("$base/$item");
@@ -10,6 +20,7 @@ require_once "assets/Parsedown.php";
 
 $student = $_GET['student'];
 $file = $_GET['file'];
+$authorName = getPseudoAndThemeName($renames, $student, 'pseudo');
 
 $path = "articles/$student/$file";
 
@@ -68,36 +79,34 @@ $mdContent = preg_replace(
 
     <div id="themes">
         <legend>Changer le thème :</legend>
-        <?php foreach ($students as $student): $studentSlug = htmlspecialchars($student); ?>
+        <?php foreach ($students as $themeStudent): $studentSlug = htmlspecialchars($themeStudent); ?>
+        <?php $themeName = getPseudoAndThemeName($renames, $themeStudent, 'theme-name'); ?>
         <div>
             <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
                 onChange="changeTheme()" checked />
             <label for="theme-<?= $studentSlug ?>">
-                <?= ucfirst($studentSlug) ?>
+                <?= htmlspecialchars($themeName) ?>
             </label>
         </div>
         <?php endforeach; ?>
     </div>
 
     <header>
-        <p class="title">
-            <?= htmlspecialchars($title) ?>
-        </p>
+        <p class="title"><?= htmlspecialchars($title) ?></p>
+        <p class="author"><?= htmlspecialchars($authorName) ?></p>
         <?php if ($date): ?>
-        <p class="date">
-            <?= htmlspecialchars($date) ?>
-        </p>
+            <p class="date"><?= htmlspecialchars($date) ?></p>
         <?php endif; ?>
         <?php if ($tags): ?>
-        <p class="tags">
-            <?php foreach (explode(',', $tags) as $tag): ?>
-            <?php if (isset($tag) && $tag !== ''): ?>
-            <span class="tag">
-                <?= htmlspecialchars(trim($tag)) ?>
-            </span>
-            <?php endif; ?>
-            <?php endforeach; ?>
-        </p>
+            <p class="tags">
+                <?php foreach (explode(',', $tags) as $tag): ?>
+                    <?php if (isset($tag) && $tag !== ''): ?>
+                        <span class="tag">
+                            <?= htmlspecialchars(trim($tag)) ?>
+                        </span>
+                    <?php endif; ?>
+                <?php endforeach; ?>
+            </p>
         <?php endif; ?>
     </header>
 
