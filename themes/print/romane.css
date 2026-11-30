@@ -1,0 +1,133 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+body {
+  position: relative;
+  box-sizing: border-box;
+  width: 210mm;
+  padding-top: 10mm;
+  background: none;
+}
+
+body::before {
+  content: "";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 210mm;
+  height: 297mm;
+  z-index: -1;
+  background-image: linear-gradient(rgba(255, 246, 242, 0.4), rgba(255, 246, 242, 0.4)), url("../../articles/romane/assets/images/fond-lace-4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+a[href="index.php"],
+#themes {
+  display: none;
+}
+
+header {
+  position: static;
+  width: 174mm;
+  margin: 0 0 0 18mm;
+  padding: 34mm 14mm 4mm;
+  box-sizing: border-box;
+  text-align: center;
+  background: rgba(255, 246, 242, 0.55);
+  border-radius: 87mm 87mm 0 0;
+}
+header .title {
+  font-family: "OldStandard", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 22pt;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #1a0d0f;
+  margin: 0 0 2mm;
+}
+header .date {
+  margin: 0;
+  font-family: "DM Mono", "Courier New", monospace;
+  font-size: 11pt;
+  line-height: 1.3;
+  color: #c8283c;
+}
+header .tags {
+  margin: 1mm 0 0;
+  font-family: "DM Mono", "Courier New", monospace;
+  font-size: 10pt;
+  line-height: 1.3;
+  color: #c8283c;
+}
+
+article {
+  position: static;
+  float: none;
+  width: 174mm;
+  height: auto;
+  min-height: 150mm;
+  overflow: visible;
+  margin: 0 0 0 18mm;
+  padding: 12mm 14mm;
+  box-sizing: border-box;
+  text-align: center;
+  background: rgba(255, 246, 242, 0.55);
+  border-radius: 0;
+  box-shadow: none;
+
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+article p {
+  font-family: "OldStandard", Georgia, serif;
+  font-size: 15pt;
+  line-height: 1.5;
+  color: #1a0d0f;
+  margin: 0 0 1em;
+  orphans: 3;
+  widows: 3;
+}
+article h2,
+article h3 {
+  font-family: "OldStandard", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #c8283c;
+  break-after: avoid;
+}
+article::after {
+  content: "✦";
+  display: block;
+  margin-top: 1em;
+  text-align: center;
+  color: #c8283c;
+}
+
+article p:has(> img) {
+  float: none;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 8mm;
+  padding: 3mm;
+  box-sizing: border-box;
+  background: white;
+  box-shadow: 0 0 14px 8px white;
+  break-inside: avoid;
+}
+article p:has(> img) img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100mm;
+  border: none;
+  box-shadow: none;
+  object-fit: contain;
+}

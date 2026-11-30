@@ -20,6 +20,12 @@ body{
     margin: 0;
 }
 
+/* .author {
+    font-size: 10pt;
+    font-family: "azeret italic";
+    text-align: right;
+    margin-right: 3%;
+} */
 
 article {
     font-family: "azeret";
@@ -108,7 +114,7 @@ header .title {
     margin-top: 2%;
     margin-bottom: 3%;
     font-family: "bbbsprat";
-    font-size: 40pt;
+    font-size: 60pt;
     color: aquamarine;
     -webkit-text-stroke: 2px black;
     line-height: 110%;
@@ -132,7 +138,12 @@ body > a:hover{
 body > a::first-letter {
     font-size: 110px;
 } 
-
+body .author{
+    font-size: 10pt;
+    font-family: "azeret italic";
+    text-align: right;
+    margin-right: 3%;
+}
 p > img{
     width: 50%;
     height: 70%;
