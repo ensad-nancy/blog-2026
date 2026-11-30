@@ -3,10 +3,17 @@
     margin: 0cm;}
 
 article {
-       position: fixed ; top: 40px;
-       margin: 150px;
+       position: static;
+       margin-left: 200px;
+       margin-right: 20px;
+       margin-bottom: 80px;
+       margin-top: 20px;
        text-align: right;
-      direction: rtl;}
+      direction: rtl;
+
+    }
+
+
 a{display: none;}
 
 
@@ -14,12 +21,36 @@ a{display: none;}
     display: none;
 }
 
-body { 
-    background-image: url("../../articles/sahar/assets/images/arbre.jpg");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
 
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 210mm;
+    height: 297mm;
+    background-image: url("../../articles/sahar/assets/images/arbree.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+article h1 { display: none;
+}
+header .title,
+header .date,
+header .tags {
+    position: static;
+    transform: none;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10mm 5mm;
+    gap: 3mm;
 }
