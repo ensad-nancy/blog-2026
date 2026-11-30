@@ -1,0 +1,128 @@
+ @font-face {
+    font-family: "FT88B";
+    src: url("../../articles/garance/assets/fonts/FT88-Bold.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88I";
+    src: url("../../articles/garance/assets/fonts/FT88-Italic.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88G";
+    src: url("../../articles/garance/assets/fonts/FT88-Gothique.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88R";
+    src: url("../../articles/garance/assets/fonts/FT88-Regular.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88S";
+    src: url("../../articles/garance/assets/fonts/FT88-School.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88E";
+    src: url("../../articles/garance/assets/fonts/FT88-Serif.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FLECHE";
+    src: url("../../articles/garance/assets/fonts/pixel.ttf"), format(otf);
+    font-weight: 100;
+}
+
+:root {
+  --random-color: #${Math.floor(Math.random()*16777215).toString(16)};
+}
+
+@-webkit-keyframes couleur {
+    0% {
+        -webkit-filter: hue-rotate(0deg);
+    }
+
+    100% {
+        -webkit-filter: hue-rotate(360deg);
+    }
+}
+
+/* @import "../../themes/article/garance.css"; */
+
+@page{
+    size: A4;
+    padding: 0;
+    margin: 0 !important;
+}
+
+ body{
+    font-family: "FT88R";
+    display: grid;
+    grid-template-areas: 
+    "main"
+    "header";
+    background: var(--random-color);
+    margin: 0;
+ }
+
+ #themes{
+    display: none;
+ }
+ 
+ a{
+    display: none;
+ }
+
+ #tags{}
+
+ article{
+    grid-area: main;
+    margin: 0;
+ }
+
+ header{
+    grid-area: header;
+    grid-template-areas: 
+    "date titre tags";
+ }
+
+ 
+header .title {
+    grid-area: titre;
+    font-family: "FT88G";
+    font-size: 20pt;
+    color: rgb(0, 0, 0);
+}
+
+header .date {
+    grid-area: date;
+    font-family: "FT88I";
+    font-size: 10pt;
+    color: rgb(0, 0, 0);
+}
+
+header .tags {
+    grid-area: tags;
+    font-family: "FT88R";
+    font-size: 10pt;
+    color: rgb(0, 0, 0);
+}
+
+
+article h1{
+    font-family: "FT88G";
+    font-size: 40pt;
+    text-align: center;
+}
+
+
+ article p{
+    font-size: 14pt;
+ } 

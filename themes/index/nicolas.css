@@ -1,4 +1,3 @@
-
 @font-face {
   font-family: "Karrik";
   src: url("../../articles/nicolas/assets/fonts/Karrik-Regular.woff2") format("woff2");
@@ -8,116 +7,133 @@
 }
 
 
-body {
-font-family: "Karrik", serif;
-margin: 0;
-background-color: rgb(253, 253, 253);
-text-align: left;
-display: grid;
-grid-template-areas:
-"a b c"
-"d e f"
-"d e g";
-grid-template-columns: 120px 1fr 350px;
-grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr) 20px;
-column-gap: 20px;
-padding: 0;
-height: 100vh;
-overflow: hidden;
-column-gap: 0;
-row-gap: 0;
+:root {
+  --titre: 87px;
+  --bandeau: 85px;
+  --zone: calc(100vh - var(--titre) - var(--bandeau));
 }
+
+
+body {
+  font-family: "Karrik", serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden;
+  background-color: rgb(253, 253, 253);
+  text-align: left;
+  display: grid;
+  grid-template-areas:
+    "a b c"
+    "d e f"
+    "d e g";
+  grid-template-columns: 200px 1fr 350px;
+  grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr) 20px;
+  column-gap: 0;
+  row-gap: 0;
+}
+
+
 #title {
   grid-column-start: a;
   grid-column-end: c;
   text-align: center;
 }
-#filtres {
-grid-area: g;
-width: 100%;
-height: 100%;
-box-sizing: border-box;
-border: solid 1px rgb(0, 0, 0);
-padding: 10px;
-overflow-y: auto;
+
+h1 {
+  font-size: 30pt;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--titre);
+  margin: 0;
+  border-bottom: solid 1px rgb(11, 11, 11);
+  box-sizing: border-box;
+  width: 100%;
+  background: url("globe.png") no-repeat 20px center / auto 80%;
+ transition: border-bottom-width 0.2s, color 0.8s, text-shadow 0.8s;
+  text-shadow: 0 0 0 rgb(11, 11, 11);
+}
+
+
+h1:hover {
+
+  cursor: pointer;
+  color: transparent;
+  text-shadow: 0 0 3px rgb(28, 28, 28);
 }
 
 
 a {
-
-height: 30px;
+  height: 30px;
   width: 100%;
   box-sizing: border-box;
   text-align: center;
   font-size: 20pt;
 }
+
+
 main a {
-font-size: 35pt;
+  font-size: 35pt;
+  display: block;
+  height: auto;
+  margin-bottom: 40px;
+  transition: filter 0.8s;
 }
 
 
-body>p {
-  grid-area: f;
+main a div:hover {
+  cursor: pointer;
+  filter: blur(2px);
 }
+
 
 header {
   display: none;
-  
+  grid-area: b;
 }
+
+
 #themes {
-  width: 200px;
+  width: 100%;
 }
 
 #themes legend {
   border: solid 1px rgb(11, 11, 11);
+  border-top: none;
+  border-bottom: none;
+  border-right: none;
   height: 60px;
   width: 100%;
   box-sizing: border-box;
-    font-size: 20pt;
-animation: clignote 2s steps(1) infinite;
-border-top: none;
-border-bottom: none;
+  font-size: 20pt;
+  animation: clignote 2s steps(1) infinite;
 }
 
 @keyframes clignote {
-0%   { opacity: 1; }
-50%  { opacity: 0; }
-100% { opacity: 1; }
+  0%   { opacity: 1; }
+  50%  { opacity: 0; }
+  100% { opacity: 1; }
 }
 
 #themes div {
   border: solid 1px rgb(11, 11, 11);
+  border-bottom: none;
+  border-right: none;
   height: 25pt;
   width: 100%;
   box-sizing: border-box;
-  text-align: left;
   text-align: center;
   font-size: 20pt;
-transition: background-color 0.2s, color 0.2s, filter 0.2s;
-border-bottom: none;
+  transition: background-color 0.2s, color 0.8s, text-shadow 0.8s;
+  text-shadow: 0 0 0 rgb(11, 11, 11);
 }
+
 #themes div:hover {
-
-cursor: pointer;
-filter: blur(2px);
+  cursor: pointer;
+  color: transparent;
+  text-shadow: 0 0 3px rgb(11, 11, 11);
 }
-
-
-main {
-grid-area: e;
-height: calc(100vh - 165px);
-overflow-y: auto;
-border: solid 1px rgb(0, 0, 0);
-box-sizing: border-box;
-text-align: center;
-border-top: none;
-margin-left: 79px;
-line-height: 10pt;
-}
-main p {
-max-width: 100%;
-}
-
 
 input[type="radio"] {
   position: absolute;
@@ -128,8 +144,20 @@ input[type="radio"] {
 }
 
 
-header {
-  grid-area: b;
+main {
+  grid-area: e;
+  height: var(--zone);
+  overflow-y: auto;
+  border: solid 1px rgb(0, 0, 0);
+  border-top: none;
+  box-sizing: border-box;
+  margin-left: 0;
+  text-align: center;
+  line-height: 1.1;
+}
+
+main p {
+  max-width: 100%;
 }
 
 article {
@@ -137,51 +165,35 @@ article {
   height: 100vh;
   overflow: auto;
 }
-h1 {
-display: flex;
-align-items: center;
-justify-content: center;
-height: 80px;
-margin: 0;
-border-bottom: solid 1px rgb(11, 11, 11);
-box-sizing: border-box;
-width: 100%;
-transition: border-bottom-width 0.2s, filter 0.2s;
- background: url("globe.png") no-repeat 20px center / auto 80%;
+
+body > p {
+  grid-area: f;
+  width: 100%;
+  max-width: 100%;
+  height: var(--zone);
+  box-sizing: border-box;
+  margin: 0;
+  margin-left: -1px;
+  padding: 10px;
+  border: solid 1px rgb(0, 0, 0);
+  border-top: none;
+  overflow-y: auto;
+  font-size: 20pt;
+  line-height: 22pt;
 }
 
-h1:hover {
-border-bottom: solid 2px rgb(11, 11, 11);
-cursor: pointer;
-filter: blur(1px);
+#filtres {
+  grid-area: g;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-top: solid 1px rgb(11, 11, 11);
+  padding: 10px;
+  overflow-y: auto;
 }
 
 img { display: none !important; }
-
-body>p {
-grid-area: f;
-max-width: 100%;
-width: 100%;
-box-sizing: border-box;
-border: solid 1px rgb(0, 0, 0);
-margin: 0;
-padding: 10px;
-height: calc(100vh - 165px);
-overflow-y: auto;
-border-top: none;
-margin-left: -1px;
-font-size: 20pt;
-line-height: 22pt;
-}
-main a div:hover {
-
-cursor: pointer;
-filter: blur(2px);
-}
-#filtres {
-border: none;
-border-top: solid 1px rgb(11, 11, 11);
-}
 
 body::after {
   content: "";
@@ -189,10 +201,8 @@ body::after {
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 85px; 
-  background: #ffff80 url("endad-en-lutte.png") left center / auto 100% repeat-x;
-  pointer-events: none;
+  height: var(--bandeau);
   background: #ffff80 url("endad-en-lutte.png") left center / 1480px 80px repeat-x;
   border-top: solid 1px rgb(11, 11, 11);
-  
+  pointer-events: none;
 }
