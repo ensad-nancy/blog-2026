@@ -1,0 +1,89 @@
+@page{
+    size: A4;
+    margin: 5mm;
+}
+
+body{
+    background-image: image-set("../../articles/sarah/assets/images/decoupe.png");
+    background-size: 55%;
+    background-position: center;
+    
+}
+
+body > a{
+    visibility: hidden;
+    display: none;
+}
+
+#themes {
+    visibility: hidden;
+    display: none;
+}
+
+header{
+    color:rgb(171, 178, 184);
+    margin-right: 50%;
+}
+
+p.title{
+    font-family: "tiny140";
+    font-size: 25px;
+    margin-bottom: -10px;
+}
+
+p.date{
+    font-family: "tiny140";
+    font-size: 20px;
+}
+
+p.tags{
+    font-family: "tiny140";
+    font-size: 20px;
+    margin-top: -10px;
+}
+
+article{
+    columns: 2;
+    column-gap: 10mm;
+    text-align: center;
+}
+
+article > h1{
+    font-family: "tiny140";
+    font-size: 40px;
+}
+
+article > h2{
+    font-family: "tiny140";
+    font-size: 25px;
+}
+
+article > p{
+    font-family: "panchi";
+    font-size: 16px;
+    line-height: 28px;
+}
+
+img{
+    width: 80%;
+    image-rendering: pixelated;
+    filter: grayscale(80%);
+}
+
+@font-face{
+    font-family: "tiny80";
+    font-weight: regular;
+    src: url(../../articles/sarah/assets/font/TINY5x3-80.otf) format("opentype");
+}
+
+@font-face{
+    font-family: "tiny140";
+    font-weight: regular;
+    src: url(../../articles/sarah/assets/font/TINY5x3-140.otf) format("opentype");
+}
+
+@font-face{
+    font-family: "panchi";
+    font-weight: regular;
+    src: url(../../articles/sarah/assets/font/Panchi\ Mono.otf) format("opentype");
+}

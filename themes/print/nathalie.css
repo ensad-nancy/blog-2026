@@ -1,0 +1,105 @@
+@import url('https://use.typekit.net/unk2nkr.css');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@page {
+    size: 210mm 297mm;
+    margin: 15mm;
+}
+
+@media print {
+
+    /* General */
+
+    body {
+        font-family: "Space Grotesk", sans-serif;
+        background: white;
+        color: black;
+        font-size: 15px;
+        margin: 0;
+        padding: 0;
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        text-align: right;
+    }
+
+
+    /* Navigation */
+
+    #themes,
+    body > a {
+        display: none;
+    }
+
+
+    /* Article header */
+
+    header {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 25px;
+        text-align: right;
+    }
+
+    header .title {
+        font-family: "pf-pixelscript", sans-serif;
+        font-size: 36px;
+        font-weight: 400;
+        color: #ff3aa5;
+        text-shadow: none;
+        margin: 0 0 15px;
+    }
+
+    header .date,
+    header .tags {
+        font-size: 12px;
+    }
+
+
+    /* Article */
+
+    article {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        text-align: right;
+    }
+
+    article h1,
+    article h2,
+    article h3 {
+        font-family: "pf-pixelscript", sans-serif;
+        font-size: 26px;
+        font-weight: 400;
+        color: #ff3aa5;
+        break-after: avoid;
+    }
+
+    article p {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0 0 15px;
+    }
+
+
+    /* Images */
+
+    article img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: 130mm;
+        margin: 20px 0 20px auto;
+        break-inside: avoid;
+    }
+
+
+    /* Links */
+
+    article a {
+        color: #ff3aa5;
+    }
+}

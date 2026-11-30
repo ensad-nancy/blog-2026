@@ -29,8 +29,8 @@ changeTheme = () => {
 // document.querySelectorAll('input[name="theme"]')[randomTheme].checked = true;
 // changeTheme();
 
-// Charger le thème sauvegardé au rechargement de la page
 window.addEventListener('DOMContentLoaded', () => {
+    // Charger le thème sauvegardé au rechargement de la page
     const savedTheme = localStorage.getItem('selectedTheme');
     if (savedTheme) {
         const radio = document.querySelector(`input[name="theme"][value="${savedTheme}"]`);
@@ -41,4 +41,11 @@ window.addEventListener('DOMContentLoaded', () => {
     if (document.querySelector('input[name="theme"]:checked')) {
         changeTheme();
     }
+    // Récupérer les infos de l'article et les assigner à des variables CSS
+    var title = document.querySelector("header .title");
+    document.querySelector(":root").style.setProperty("--article-title", `"${title.textContent.trim()}"`);
+    var author = document.querySelector("header .author");
+    document.querySelector(":root").style.setProperty("--article-author", `"${author.textContent.trim()}"`);
+    var themeLabel = document.querySelector('input[name="theme"]:checked+label');
+    document.querySelector(":root").style.setProperty("--article-theme", `"${themeLabel.textContent.trim()}"`);
 });

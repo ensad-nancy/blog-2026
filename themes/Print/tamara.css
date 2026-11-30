@@ -1,0 +1,82 @@
+@font-face{
+    font-family:'chubi';
+    src: url("../../articles/tamara/assets/Chubi_Trial/Chubi-Heavy.woff") format("woff");
+}
+
+@font-face{
+    font-family:'nudles';
+    src: url("../../articles/tamara/assets/nudles-main/webfonts/Nudles-Regular.woff2") format("woff2");
+}
+
+@page{
+    margin: 15mm 0 15mm 0;
+    background-image: url(../../articles/tamara/assets/images/grillepetite.jpg) ;
+}
+
+body{
+    margin: 0;
+}
+
+#themes {
+    display: none;
+}
+
+article{
+   margin-left: 15vw;
+   margin-top: 0;
+   margin-right: 15vw;
+   margin-bottom: 3vh;
+   padding: 2vh 3vw 0vh 1vw;
+   text-align: justify;
+   word-spacing: 10%;
+   line-height: 200%;
+   background-color: rgb(255 255 255);
+   outline-style: dotted;
+   outline-color: rgb(91, 147, 51);
+   outline-width: thin;
+   
+}
+
+img{
+    width: 60vw ;
+    left: 50vw;
+}
+
+legend{
+    display: none;
+}
+
+h1{
+    font-family: 'chubi';
+    margin: 0%;
+    color: rgb(91, 147, 51); 
+}
+
+h2{
+    font-family: 'nudles';
+    font-size:small;
+    margin-top: 1%;
+    color: rgb(91, 147, 51); 
+}
+
+p{
+    font-family: 'nudles';
+    font-size: large;
+    color: rgb(91, 147, 51); 
+}
+
+.title{
+display: none;
+}
+
+.date{
+display: none;
+}
+
+.tags{
+display: none;
+}
+
+a{
+    display: none;
+}
