@@ -46,6 +46,8 @@ window.addEventListener('DOMContentLoaded', () => {
     document.querySelector(":root").style.setProperty("--article-title", `"${title.textContent.trim()}"`);
     var author = document.querySelector("header .author");
     document.querySelector(":root").style.setProperty("--article-author", `"${author.textContent.trim()}"`);
+    var date = document.querySelector('header .date');
+    document.querySelector(":root").style.setProperty("--article-date", `"${date.textContent.trim()}"`);
     var themeLabel = document.querySelector('input[name="theme"]:checked+label');
     document.querySelector(":root").style.setProperty("--article-theme", `"${themeLabel.textContent.trim()}"`);
 });
