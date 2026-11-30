@@ -52,7 +52,7 @@ h1 {
   width: 100%;
   background: url("globe.png") no-repeat 20px center / auto 80%;
  transition: border-bottom-width 0.2s, color 0.8s, text-shadow 0.8s;
-  text-shadow: 0 0 0 rgb(11, 11, 11);   /* point de départ : ombre nette */
+  text-shadow: 0 0 0 rgb(11, 11, 11);
 }
 
 
