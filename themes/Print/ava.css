@@ -1,3 +1,7 @@
+#themes {
+    display: none;
+}
+
 article {
     position: relative;
     width: 600px;
@@ -14,10 +18,6 @@ article {
     justify-content: center;
 }
 
-article:hover {
-    animation: tremble 0.15s infinite;
-}
-
 p {
     font-family: Arial, Helvetica, sans-serif;
     color: black;
@@ -29,26 +29,19 @@ img,
     display: none;
 }
 
-::selection {
-    background: black;
-    color: black;
-}
-
 p.title,
 h2 {
     position: fixed;
     left: 0;
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 50px;
+    font-size: 40px;
     line-height: 10vh;
     text-align: left;
     text-transform: uppercase;
+    }
 
- 
-}
-
-h2 {
+    h2 {
     top: 30px;
     width: 100vw;
     padding: 0;
@@ -56,87 +49,9 @@ h2 {
     white-space: nowrap;
 }
 
-p.date,
-p.tags {
-    position: fixed;
-    left: -10px;
-    width: 100%;
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: right;
-}
-
-p.date { bottom: 0; }
-p.tags { bottom: 20px; }
-
-@property --n {
-    syntax: "<number>";
-    inherits: true;
-    initial-value: 0;
-}
-
-@keyframes compte {
-    to { --n: 40; }
-}
-
-article p:not(.title):not(.date):not(.tags) {
-    animation: compte 80s steps(40, start) 2s forwards;
-
-    text-shadow:
-        22vw 14vh 0 rgb(0 0 0 / clamp(0, var(--n), 1)),
-        -30vw 32vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 1), 1)),
-        12vw -28vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 2), 1)),
-        -18vw -10vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 3), 1)),
-        38vw 26vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 4), 1)),
-        -8vw 44vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 5), 1)),
-        30vw -18vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 6), 1)),
-        -36vw -4vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 7), 1)),
-        4vw 22vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 8), 1)),
-        26vw 40vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 9), 1)),
-        -24vw -34vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 10), 1)),
-        40vw -8vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 11), 1)),
-        -12vw 18vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 12), 1)),
-        16vw -40vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 13), 1)),
-        -40vw 12vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 14), 1)),
-        0vw -22vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 15), 1)),
-        34vw 6vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 16), 1)),
-        -28vw -24vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 17), 1)),
-        8vw 36vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 18), 1)),
-        -4vw -44vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 19), 1)),
-        20vw -12vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 20), 1)),
-        -42vw 28vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 21), 1)),
-        42vw -30vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 22), 1)),
-        -16vw 42vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 23), 1)),
-        28vw 20vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 24), 1)),
-        -34vw 8vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 25), 1)),
-        14vw -6vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 26), 1)),
-        -22vw -42vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 27), 1)),
-        44vw 40vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 28), 1)),
-        -6vw -16vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 29), 1)),
-        36vw -38vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 30), 1)),
-        -44vw -18vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 31), 1)),
-        10vw 28vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 32), 1)),
-        -26vw 20vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 33), 1)),
-        24vw -32vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 34), 1)),
-        -10vw 34vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 35), 1)),
-        32vw -22vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 36), 1)),
-        -38vw 40vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 37), 1)),
-        18vw 44vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 38), 1)),
-        -2vw 6vh 0 rgb(0 0 0 / clamp(0, calc(var(--n) - 39), 1));
-}
 
 body > a {
-  position: fixed;
-  top: 10px;
-  left: 10px;
-  z-index: 9999;
-  display: block;
-  width: 80px;
-  height: 80px;
-  background: url("../../articles/ava/assets/images/exit.jpeg") center / contain no-repeat;
-  color: transparent;
-  overflow: hidden;
-  white-space: nowrap;
+  display: none;
 }
 
 h2,
@@ -144,86 +59,14 @@ p.title {
     top: 70px;
 }
 
-header::after {
-  content: "";
-  position: fixed;
-  top: 10px;
-  right: 10px;
-  z-index: 9999;
-  width: 80px;
-  height: 80px;
-  background: url("../../articles/ava/assets/images/ritaline.png") center / contain no-repeat;
-  cursor: pointer;
-}
-body:has(header:hover) * {
-  text-shadow: none !important;
-  animation: none !important;
-}
 
-:root {
-  --marge: 10px;
-}
+@page {
+  margin: 50mm;
 
-body > a {
-  top: var(--marge);
-  left: var(--marge);
-}
-
-header::after {
-  top: var(--marge);
-  right: var(--marge);
-}
-
-h2,
-p.title {
-  left: var(--marge);
-  right: var(--marge);
-  width: auto;
-}
-
-p.date,
-p.tags {
-  left: var(--marge);
-  right: var(--marge);
-  width: auto;
-}
-
-p.date { bottom: var(--marge); }
-p.tags { bottom: calc(var(--marge) + 20px); }
-
-body > a,
-header::after {
-  top: 10px;
-  width: 80px;
-  height: 80px;
-  background-position-y: top;
-}
-
-body > a {
-  left: 10px;
-}
-
-header::after {
-  right: 10px;
-}
-
-:root {
-  --s: clamp(60px, 9vw, 90px);
-  --marge: 20px;
-}
-
-@media (max-width: 700px) {
-  :root {
-    --s: min(66px, 15vw);
-    --marge: 10px;
+  @bottom-left-corner {
+    content: element(tags);
   }
-}
-
-header,
-header * {
-  pointer-events: none;
-}
-
-header::after {
-  pointer-events: auto;
+  @bottom-right-corner {
+    content: element(date);
+  }
 }
