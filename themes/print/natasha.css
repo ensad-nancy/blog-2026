@@ -20,15 +20,19 @@
 }
 
 @page{
-    margin:3mm;
+    margin:7mm;
     size:A4;
-    @top-right-corner{content:var(--article-title)}
+    @bottom-left-corner{
+        content: counter(page); 
+        font-family:"Freud";
+        font-size:20pt ;
+        color:aquamarine;
+    }
 }
 
 body{font-family:"Aquifer";
     margin: 20%;
     color: rgb(67, 58, 74);
-    /*background-color: rgb(234, 205, 171);*/
     background-image: image-set("../../articles/natasha/assets/images/20261122_2226024.png");
     background-size: 125%;
     background-position: center;
