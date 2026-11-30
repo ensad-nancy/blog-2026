@@ -28,7 +28,8 @@
     }
 
     @left-bottom {
-        content: "Blog des étudiant·es de l'Ensad Nancy Communication";
+        /*content: "Blog des étudiant·es de l'Ensad Nancy Communication";*/
+        content: var(--article-title);
         font-family: "Spectral";
         font-size: 11px;
         /*font-weight: 200;*/
