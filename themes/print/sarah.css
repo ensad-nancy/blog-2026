@@ -1,6 +1,13 @@
 @page{
     size: A4;
-    margin: 5mm;
+    margin: 10mm;
+    @bottom-center{
+        content: counter(page);
+        font-family: "tiny140";
+        font-size: 23px;
+        margin-bottom: 5mm;
+        color:rgb(171, 178, 184);
+    }
 }
 
 body{
@@ -23,28 +30,31 @@ body > a{
 header{
     color:rgb(171, 178, 184);
     margin-right: 50%;
+    font-family: "tiny140";
+}
+
+p.author{
+    font-size: 20px;
+    margin-bottom: -10px;
 }
 
 p.title{
-    font-family: "tiny140";
     font-size: 25px;
     margin-bottom: -10px;
 }
 
 p.date{
-    font-family: "tiny140";
     font-size: 20px;
 }
 
 p.tags{
-    font-family: "tiny140";
     font-size: 20px;
     margin-top: -10px;
 }
 
 article{
     columns: 2;
-    column-gap: 10mm;
+    column-gap: 20mm;
     text-align: center;
 }
 
