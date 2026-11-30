@@ -1,6 +1,16 @@
 <?php
 $base = "articles";
 
+$renameContent = file_get_contents(__DIR__ . "/rename.json");
+$renames = json_decode($renameContent, true, 512, JSON_THROW_ON_ERROR);
+
+function getPseudoAndThemeName(array $renames, string $student, string $field): string{
+    $studentNames = $renames[$student];
+
+    $newName = $studentNames[$field] ?? null;
+    return is_string($newName) && $newName !== "" ? $newName : $student;
+}
+
 // Ne garder que les dossiers dans "articles"
 $students = array_filter(array_diff(scandir($base), [".", ".."]), function ($item) use ($base) {
     return is_dir("$base/$item");
@@ -49,14 +59,15 @@ function parseFrontMatter($path)
     <div id="themes">
         <legend>Changer le thème :</legend>
         <?php foreach ($students as $student): $studentSlug = htmlspecialchars($student); ?>
-        <div>
-            <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
-                onChange="changeTheme()" checked />
-            <label for="theme-<?= $studentSlug ?>">
-                <?= htmlspecialchars($student) ?>
-            </label>
-        </div>
-        <?php endforeach; ?>
+            <?php $themeName = getPseudoAndThemeName($renames, $student, 'theme-name'); ?>
+                <div>
+                    <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
+                        onChange="changeTheme()" checked />
+                    <label for="theme-<?= $studentSlug ?>">
+                        <?= htmlspecialchars($themeName) ?>
+                    </label>
+                </div>
+            <?php endforeach; ?>
     </div>
 
     <div id="filtres">
@@ -74,7 +85,7 @@ function parseFrontMatter($path)
                 <option value="all">Toustes les auteur·ices</option>
                 <?php foreach ($students as $student): ?>
                 <option value="<?= htmlspecialchars($student) ?>">
-                    <?= htmlspecialchars($student) ?>
+                    <?= htmlspecialchars(getPseudoAndThemeName($renames, $student, 'pseudo')) ?>
                 </option>
                 <?php endforeach; ?>
             </select>
@@ -123,7 +134,7 @@ function parseFrontMatter($path)
                 </h3>
                 <footer>
                     <p><strong>Auteur·ice :</strong>
-                        <?= htmlspecialchars($article['student']) ?>
+                        <?= htmlspecialchars(getPseudoAndThemeName($renames, $article['student'], 'pseudo')) ?>
                     </p>
                     <p><strong>Date :</strong>
                         <?= htmlspecialchars($article['date']) ?>

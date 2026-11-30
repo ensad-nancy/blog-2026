@@ -1,4 +1,5 @@
 
+@import url(http://localhost:8888/index.php);
 /* FONTS */
 
 @font-face {
@@ -24,6 +25,8 @@
 
 @media print {
 
+    /* Page */
+
     body {
         margin: 0 !important;
         background: #fff !important;
@@ -33,14 +36,6 @@
         -webkit-print-color-adjust: exact;
     }
 
-    /* Disable animations */
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
-        transform: none !important;
     }
 
     /* Retour */
@@ -111,10 +106,8 @@
     #themes::after {
         content: "" !important;
         display: block !important;
-
         width: 100% !important;
         height: 12mm !important;
-
         margin: 0 !important;
         background: #000 !important;
         border-radius: 8px !important;
@@ -124,8 +117,9 @@
 
     header {
         display: block !important;
-        margin: 0 0 10mm !important;
+        margin: 0 0 12mm 4em !important;
         padding: 0 !important;
+        max-width: 145mm !important;
 
         font-family: 'MyDidot', serif !important;
         font-size: 14pt !important;
@@ -137,7 +131,6 @@
         display: inline !important;
         margin: 0 !important;
         padding: 0 !important;
-
         font-family: inherit !important;
         font-size: inherit !important;
     }
@@ -160,8 +153,9 @@
     /* Article */
 
     article {
-        margin: 0 !important;
-        max-width: none !important;
+        margin: 0 0 0 4em !important;
+        padding: 0 !important;
+        max-width: 145mm !important;
 
         font-family: 'MyDidot', serif !important;
         font-size: 13pt !important;
@@ -169,19 +163,30 @@
         color: #111 !important;
     }
 
+    /* Headings */
+
     article h1,
     article h2,
     article h3,
     article h4,
     article h5,
     article h6 {
-        margin: 0 0 8mm !important;
+        margin:
+            0 0 10mm -1.5em !important;
 
         font-family: 'MyTitleFont', serif !important;
         font-size: 28pt !important;
         line-height: 1.2 !important;
         color: #000 !important;
     }
+
+    /* Paragraphs */
+
+    article p {
+        margin: 0 0 6mm !important;
+    }
+
+    /* Images */
 
     article img {
         display: block !important;
@@ -190,4 +195,5 @@
         margin: 6mm 0 !important;
         break-inside: avoid !important;
     }
-}
+
+

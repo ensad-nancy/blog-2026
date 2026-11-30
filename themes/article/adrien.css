@@ -393,7 +393,7 @@ article p {
     line-height: inherit !important;
     margin-bottom: var(--base-margin);
     text-indent: var(--text-indent);
-    hyphens: auto;
+    /*hyphens: auto;*/
 }
 
 article h1 {
