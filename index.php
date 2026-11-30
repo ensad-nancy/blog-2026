@@ -53,7 +53,7 @@ function parseFrontMatter($path)
             <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
                 onChange="changeTheme()" checked />
             <label for="theme-<?= $studentSlug ?>">
-                <?= ucfirst($studentSlug) ?>
+                <?= htmlspecialchars($student) ?>
             </label>
         </div>
         <?php endforeach; ?>
@@ -74,7 +74,7 @@ function parseFrontMatter($path)
                 <option value="all">Toustes les auteur·ices</option>
                 <?php foreach ($students as $student): ?>
                 <option value="<?= htmlspecialchars($student) ?>">
-                    <?= ucfirst(htmlspecialchars($student)) ?>
+                    <?= htmlspecialchars($student) ?>
                 </option>
                 <?php endforeach; ?>
             </select>
@@ -123,7 +123,7 @@ function parseFrontMatter($path)
                 </h3>
                 <footer>
                     <p><strong>Auteur·ice :</strong>
-                        <?= ucfirst(htmlspecialchars($article['student'])) ?>
+                        <?= htmlspecialchars($article['student']) ?>
                     </p>
                     <p><strong>Date :</strong>
                         <?= htmlspecialchars($article['date']) ?>
