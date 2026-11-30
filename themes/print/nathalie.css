@@ -3,7 +3,11 @@
 
 @page {
     size: 210mm 297mm;
-    margin: 15mm;
+    margin: 20mm 5mm 5mm 18mm;
+}
+
+@top-right-corner {
+    content: "page" counter(page) " of " counter(pages);
 }
 
 @media print {
