@@ -25,8 +25,19 @@
     @bottom-left-corner{
         content: counter(page); 
         font-family:"Freud";
-        font-size:20pt ;
-        color:aquamarine;
+        font-size:15pt ;
+        color: rgb(67, 58, 74);
+        margin-top:0;
+    }
+    @top-right{
+        content: var(--article-author);
+        color:  rgb(234, 205, 171);
+        margin-left:0;
+    }
+    @bottom-center{
+        content: var(--article-title);
+        color:  rgb(234, 205, 171);
+        margin-left:0;
     }
 }
 
@@ -39,6 +50,7 @@ body{font-family:"Aquifer";
 }
 
 a{
+    color: rgb(67, 58, 74);
     font-family: "Freud";
     font-size: 150px;
     position: absolute;
@@ -88,4 +100,12 @@ header{
     position: absolute;
     top: 150px;
     color: rgb(234, 205, 171);
+}
+
+.title{
+    display:none;
+}
+
+.author{
+    display:none;
 }
