@@ -10,9 +10,61 @@ article {
        margin-top: 20px;
        text-align: right;
       direction: rtl;
+       display: block;
+      margin-left: 0;
+      margin-right: 5mm;
+      height: auto;
+      overflow: visible;
+      
+     }
+     article p {
+    margin: 0;
+    line-height: 1.1;
+    font-size: 10pt;
+    letter-spacing: -0.2px;
+    word-spacing: -0.5px;
+}
+article::before {
+    content: "";
+    float: left;
+    width: 85mm;
+    height: 282mm;
 
-    }
+    shape-outside: polygon(
+        0mm 0mm,
+        4mm 0mm,
+        5mm 5mm,
+        8mm 15mm,
+        11mm 25mm,
+        14mm 35mm,
+        19mm 45mm,
+        23mm 55mm,
+        29mm 65mm,
+        35mm 75mm,
+        42mm 85mm,
+        50mm 95mm,
+        58mm 105mm,
+        66mm 115mm,
+        72mm 125mm,
+        76mm 135mm,
+        80mm 145mm,
+        82mm 155mm,
+        83mm 165mm,
+        83mm 175mm,
+        83mm 185mm,
+        81mm 195mm,
+        78mm 205mm,
+        72mm 215mm,
+        64mm 225mm,
+        48mm 235mm,
+        6mm 241mm,
+        6mm 265mm,
+        12mm 282mm,
+        0mm 282mm
+    );
 
+    shape-margin: 4mm;
+}
 
 a{display: none;}
 
@@ -29,13 +81,13 @@ body::before {
     left: 0;
     width: 210mm;
     height: 297mm;
-    background-image: url("../../articles/sahar/assets/images/arbree.jpg");
+    background-image: url("../../articles/sahar/assets/images/arbree\ noirrr.jpg");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     z-index: -1;
 }
-article h1 { display: none;
-}
+/* article h1 { display: none;
+} */
 header .title,
 header .date,
 header .tags {
@@ -53,4 +105,11 @@ header {
     align-items: center;
     margin: 10mm 5mm;
     gap: 3mm;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+article img {
+    display: none;
 }
