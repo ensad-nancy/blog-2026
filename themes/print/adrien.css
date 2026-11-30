@@ -27,17 +27,26 @@
         font-feature-settings: "smcp", "c2sc" !important;
     }
 
+    @left-middle {
+        content: var(--article-author);
+        font-family: "Spectral";
+        font-size: 11px;
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        vertical-align: middle;
+        text-align: center;
+    }
+
     @left-bottom {
         /*content: "Blog des étudiant·es de l'Ensad Nancy Communication";*/
         content: var(--article-title);
         font-family: "Spectral";
         font-size: 11px;
-        /*font-weight: 200;*/
+        /*font-weight: 700;*/
         /*font-style: italic;*/
         /*font-feature-settings: "smcp", "c2sc" !important;*/
         writing-mode: vertical-rl;
         text-orientation: mixed;
-        transform: rotate(-90deg);
         vertical-align: middle;
         text-align: right;
     }
