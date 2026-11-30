@@ -1,11 +1,9 @@
 ---
-title: Hello Computer
+title: hello computer
 date: 2026-10-02
 tags: /@everygirl_is_aweirdgirl
 
 ---
-
-# hello computer 
 
 enter password,
 <br>no, not your fingerprint this time, the REAL password 
