@@ -41,7 +41,11 @@ window.addEventListener('DOMContentLoaded', () => {
     if (document.querySelector('input[name="theme"]:checked')) {
         changeTheme();
     }
-    // Récupérer le titre et l'assigner à une variable CSS
+    // Récupérer les infos de l'article et les assigner à des variables CSS
     var title = document.querySelector("header .title");
     document.querySelector(":root").style.setProperty("--article-title", `"${title.textContent.trim()}"`);
+    var author = document.querySelector("header .author");
+    document.querySelector(":root").style.setProperty("--article-author", `"${author.textContent.trim()}"`);
+    var themeLabel = document.querySelector('input[name="theme"]:checked+label');
+    document.querySelector(":root").style.setProperty("--article-theme", `"${themeLabel.textContent.trim()}"`);
 });
