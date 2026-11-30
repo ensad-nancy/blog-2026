@@ -29,8 +29,8 @@ changeTheme = () => {
 // document.querySelectorAll('input[name="theme"]')[randomTheme].checked = true;
 // changeTheme();
 
-// Charger le thème sauvegardé au rechargement de la page
 window.addEventListener('DOMContentLoaded', () => {
+    // Charger le thème sauvegardé au rechargement de la page
     const savedTheme = localStorage.getItem('selectedTheme');
     if (savedTheme) {
         const radio = document.querySelector(`input[name="theme"][value="${savedTheme}"]`);
@@ -41,4 +41,7 @@ window.addEventListener('DOMContentLoaded', () => {
     if (document.querySelector('input[name="theme"]:checked')) {
         changeTheme();
     }
+    // Récupérer le titre et l'assigner à une variable CSS
+    var title = document.querySelector("header .title");
+    document.querySelector(":root").style.setProperty("--article-title", `"${title.textContent.trim()}"`);
 });

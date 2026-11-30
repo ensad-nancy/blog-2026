@@ -1,11 +1,106 @@
+/* NOTES
+    - Start local server: php -S localhost:8000 -t .
+*/
+
 @import "../article/adrien.css";
 
-@page{
-    size: 210mm 210mm;
-    margin: 0;
+/* Styles */
+
+:root {
+    --margin-x: 1.3cm;
+    --margin-y: 0.9cm;
+    --width: 210mm;
+    /*--width: 297mm;*/
+    --height: 297mm;
+    /*--height: 210mm;*/
+}
+
+@page {
+    size: var(--width) var(--height);
+    /*size: var(--height) var(--width);*/
+    margin: var(--margin-y) var(--margin-x) var(--margin-y) calc(var(--margin-x) * 1.7);
+
+    @left-top {
+        content: counter(page) "/" counter(pages);
+        font-family: "Lack";
+        font-size: 11px;
+        font-feature-settings: "smcp", "c2sc" !important;
+    }
+
+    @left-bottom {
+        /*content: "Blog des étudiant·es de l'Ensad Nancy Communication";*/
+        content: var(--article-title);
+        font-family: "Spectral";
+        font-size: 11px;
+        /*font-weight: 200;*/
+        /*font-style: italic;*/
+        /*font-feature-settings: "smcp", "c2sc" !important;*/
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        transform: rotate(-90deg);
+        vertical-align: middle;
+        text-align: right;
+    }
 }
 
 body {
-    margin: 0;
-    background-color: #cb46ff;
+    display: flex;
+    flex-direction: column;
+    padding: initial;
+}
+
+body>a {
+    display: none;
+}
+
+header {
+    --padding: 35px;
+    position: static;
+    justify-content: center;
+    /*height: calc((var(--height) - var(--margin-y)) / 3);*/
+    margin-bottom: 60px;
+    padding: calc(var(--padding) * 1.5) var(--padding) 0 var(--padding);
+}
+
+header .tags,
+header .date {
+    font-size: 14px;
+}
+
+header .title {
+    font-size: 42px;
+}
+
+#themes {
+    display: none;
+}
+
+article {
+    --font-size: 15px;
+    height: 100%;
+    line-height: 134% !important;
+    columns: 2;
+    column-gap: 0.8cm;
+}
+
+/*@media (width >=290mm) and (height >=200mm) {
+    article {
+        columns: 3;
+    }
+}*/
+
+article h1 {
+    font-size: 28px;
+}
+
+article h2 {
+    font-size: 24px;
+}
+
+article h3 {
+    font-size: 19px;
+}
+
+article p:has(img) {
+    padding-left: 0;
 }
