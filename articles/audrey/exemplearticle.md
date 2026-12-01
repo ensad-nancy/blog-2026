@@ -4,8 +4,6 @@ date: 2026-09-28
 tags: /@everygirl_is_aweirdgirl
 ---
 
-# 5 poems of exploitation 
-
 L'exploitation mène à la création, 
 <br>création de conditions parfaites pour être soumise aux déchets institutionnels.
 
