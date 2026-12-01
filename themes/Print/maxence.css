@@ -1,3 +1,112 @@
-body{
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    }
+@font-face {
+  font-family: "tremplin";
+  src: url("../../articles/maxence/assets/fonts/tremplinregular.otf");
+}
+
+@font-face {
+  font-family: "lsvg";
+  src: url("../../articles/maxence/assets/fonts/LS-VG5000-BoldShifted.otf");
+}
+
+@page {
+  size: A4;
+  margin: 2cm;
+
+  @bottom-center {
+    content: counter(page);
+    font-family: "Barlow";
+    color: #102D50;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "tremplin";
+  font-size: 11pt;
+  line-height: 1.4;
+  color: #102D50;
+  background: #FFFFFF;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+body > a,
+#themes,
+body::before {
+  display: none;
+}
+
+header {
+  margin-bottom: 1cm;
+  padding: 1cm;
+  text-align: center;
+  background: #FFB98A;
+  border: 3pt solid #102D50;
+  break-inside: avoid;
+}
+
+.title {
+  margin: 0 0 0.5cm;
+  font-family: "lsvg";
+  font-weight: normal;
+  font-size: 26pt;
+  text-transform: uppercase;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 4pt;
+  margin: 0.2cm auto 0;
+  background: #102D50;
+}
+
+.date {
+  margin: 0 0 0.5cm;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2pt 6pt;
+  background: #102D50;
+  color: #FFFFFF;
+}
+
+article {
+  padding: 1cm;
+  border: 3pt solid #102D50;
+}
+
+article::before {
+  content: "";
+  display: block;
+  width: 24%;
+  height: 4pt;
+  margin-bottom: 0.6cm;
+  background: #102D50;
+}
+
+article h1,
+article h2,
+article h3 {
+  font-family: "lsvg";
+  font-weight: normal;
+  text-transform: uppercase;
+  break-after: avoid;
+}
+
+article p {
+  orphans: 3;
+  widows: 3;
+}
+
+article img {
+  display: none;
+  max-width: 100%;
+  break-inside: avoid;
+}

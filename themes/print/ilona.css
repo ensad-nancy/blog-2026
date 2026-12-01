@@ -1,0 +1,78 @@
+@page{
+    margin: 1cm;
+    @bottom-left{
+        content: "coucou";
+    }
+}
+
+body {
+    font-family:"Avara";
+    
+}
+
+#themes{
+    display: none;
+}
+
+a{
+    display: none;
+}
+
+p.tags{
+    display: none;
+}
+p.title{
+    position: absolute;
+    font-size: 50pt;
+    margin-top: 2cm;
+    margin-left: 1cm;
+    transform: rotate(-3deg) translateY(-50px);
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: chartreuse;
+    
+}
+p.author{
+    position: absolute;
+    font-size: 20pt;
+    margin-top: 5cm;
+    transform: rotate(-3deg) translateY(-50px);
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: chartreuse;
+    margin-left: 15cm;
+    
+}
+.date{
+    position: absolute;
+    margin-top: 5cm;
+   
+    font-size: 20pt;
+    transform: rotate(-3deg) translateY(-50px);
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: chartreuse;
+}
+
+h2{
+    position: absolute;
+    margin-top: 1cm;
+    transform: rotate(-3deg) translateY(-50px);
+}
+
+h1{
+    position: absolute;
+    margin-top: 0cm;
+    transform: rotate(-3deg) translateY(-50px);
+    
+}
+
+article{
+    position: absolute;
+    margin-top: 10cm;
+    margin-left: 20mm;
+    margin-right: 20mm;
+    font-size: 14pt;
+    
+}
+
