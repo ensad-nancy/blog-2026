@@ -1,7 +1,22 @@
 @page {
   size: A4;
-  margin: 0;
+  margin: 5mm 0 14mm 0;
+
+  background-color: #f6dcdc;
+  background-image: linear-gradient(rgba(255, 246, 242, 0.4), rgba(255, 246, 242, 0.4)), url("../../articles/romane/assets/images/fond-lace-4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  @bottom-center {
+    content: "page " counter(page);
+    font-family: "DM Mono", "Courier New", monospace;
+    font-size: 9pt;
+    color: #1a0d0f;
+    vertical-align: middle;
+  }
 }
+
 
 body {
   position: relative;
@@ -11,20 +26,6 @@ body {
   background: none;
 }
 
-body::before {
-  content: "";
-  display: block;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 210mm;
-  height: 297mm;
-  z-index: -1;
-  background-image: linear-gradient(rgba(255, 246, 242, 0.4), rgba(255, 246, 242, 0.4)), url("../../articles/romane/assets/images/fond-lace-4.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
 
 
 a[href="index.php"],
