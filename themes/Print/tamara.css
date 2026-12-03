@@ -9,9 +9,25 @@
 }
 
 @page{
-    margin: 15mm 0 15mm 0;
+    margin: 15mm 10mm 15mm 10mm;
     background-image: url(../../articles/tamara/assets/images/grillepetite.jpg) ;
-}
+
+    @bottom-left-corner{
+        content: var(--article-title);
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        vertical-align: middle;
+        text-align: right;
+    }
+
+    @top-left-corner{
+        content: var(--article-author);
+    }
+    
+    @left-middle{
+        content: var(--article-date);
+    }
+}    
 
 body{
     margin: 0;
@@ -26,7 +42,7 @@ article{
    margin-top: 0;
    margin-right: 15vw;
    margin-bottom: 3vh;
-   padding: 2vh 3vw 0vh 1vw;
+   padding: 5vh 3vw 0vh 1vw;
    text-align: justify;
    word-spacing: 10%;
    line-height: 200%;
@@ -48,6 +64,7 @@ legend{
 
 h1{
     font-family: 'chubi';
+    text-align: left;
     margin: 0%;
     color: rgb(91, 147, 51); 
 }
@@ -65,8 +82,22 @@ p{
     color: rgb(91, 147, 51); 
 }
 
+header{
+    position: absolute;
+    left: 17vw;
+    top: -1vh;
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+}
+
 .title{
-display: none;
+    font-family: 'chubi';
+}
+
+.author{
+    position: relative;
+    right:-28vw; 
 }
 
 .date{
@@ -80,3 +111,4 @@ display: none;
 a{
     display: none;
 }
+
