@@ -1,0 +1,88 @@
+@media print {
+    @page{
+        margin: 5mm;
+        
+        size:A4;
+        
+            @bottom-left-corner{
+            content: counter(page);
+            margin-top:0;
+        
+            }
+    }
+}
+body {
+    font-family:"Avara";
+    /*margin: 10mm;*/
+    
+}
+
+#themes{
+    display: none;
+}
+
+a{
+    display: none;
+}
+
+p.tags{
+    display: none;
+}
+p.title{
+    position: absolute;
+    font-size: 30pt;
+    margin-top: 15mm;
+    left: 10mm;
+
+    transform: rotate(-3deg) translateY(-50px);
+    background-color: rgb(183, 255, 0);
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: rgb(183, 255, 0);
+    
+}
+p.author{
+    position: absolute;
+    font-size: 20pt;
+    margin-top: 58mm;
+    transform: rotate(-3deg) translateY(-50px);
+    border: 1rem solid;
+    border-radius: 16px;
+    background-color: rgb(230, 255, 167);
+    border-color: rgb(230, 255, 167);
+    /*margin-left: 15cm;*/
+    right:2%;
+    
+}
+.date{
+    position: absolute;
+    margin-top: 40mm;
+    left: 50%;
+    font-size: 20pt;
+    transform: rotate(-3deg) translateY(-50px);
+    background-color: rgb(205, 255, 78);
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: rgb(205, 255, 78);
+}
+
+article{
+    position: absolute;
+    top: 25%;
+    margin-left: 20mm;
+    margin-right: 20mm;
+    /*font-size: 14pt;*/
+    background-color:rgb(231, 255, 172) ;
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: rgb(231, 255, 172);
+    
+}
+
+img{
+    position: absolute;
+    max-height: 210px;
+    right:5%;
+    top: 105%;
+    transform: rotate(-3deg) translateY(-50px);
+}

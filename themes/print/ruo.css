@@ -1,5 +1,8 @@
 
-@import url(http://localhost:8888/index.php);
+/* =========================================
+   PRINT TO WEB — PAGED MEDIA
+   ========================================= */
+
 /* FONTS */
 
 @font-face {
@@ -17,123 +20,92 @@
 /* PAGE */
 
 @page {
-    size: A4;
-    margin: 20mm;
+    size: A4 portrait;
+    margin: 20mm 5mm 15mm 18mm;
+
+    /* Top left */
+
+    @top-left {
+        content: "Blog des étudiant·es";
+        font-family: 'MyDidot', serif;
+        font-size: 9pt;
+        color: #000;
+    }
+
+    /* Bottom right: automatic pagination */
+
+    @bottom-right {
+        content: counter(page) "/" counter(pages);
+        font-family: 'MyDidot', serif;
+        font-size: 9pt;
+        color: #000;
+    }
 }
 
-/* PRINT */
+/* PRINT LAYOUT */
 
 @media print {
 
     /* Page */
 
+    html,
     body {
         margin: 0 !important;
+        padding: 0 !important;
+
         background: #fff !important;
         color: #000 !important;
-        font-family: 'MyDidot', serif !important;
-        print-color-adjust: exact;
+
+        overflow: visible !important;
+
         -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
 
+    /* Disable animations */
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
     }
 
-    /* Retour */
+    /* Hide navigation */
 
-    a[href="index.php"] {
-        display: block !important;
-        margin: 0 0 1mm !important;
-        font-size: 0 !important;
-        text-decoration: none !important;
-    }
-
-    a[href="index.php"]::before {
-        content: "Retour" !important;
-        font-family: 'MyTitleFont', serif !important;
-        font-size: 48pt !important;
-        color: #000 !important;
-    }
-
-    /* Six-pointed star */
-
-    a[href="index.php"]::after {
-        content: "" !important;
-        display: inline-block !important;
-        position: relative !important;
-
-        width: 30px !important;
-        height: 30px !important;
-
-        top: -10px !important;
-        margin-left: 6px !important;
-        vertical-align: baseline !important;
-
-        background: #000 !important;
-
-        clip-path: polygon(
-            50% 0%,
-            65% 24%,
-            93.3% 25%,
-            80% 50%,
-            93.3% 75%,
-            65% 76%,
-            50% 100%,
-            35% 76%,
-            6.7% 75%,
-            20% 50%,
-            6.7% 25%,
-            35% 24%
-        ) !important;
-    }
-
-    /* Black bar */
-
+    a[href="index.php"],
     #themes {
-        display: block !important;
-        position: static !important;
-        margin: 0 0 14mm !important;
-        padding: 0 !important;
-    }
-
-    #themes div,
-    #themes input,
-    #themes legend,
-    #themes label,
-    #themes::before {
         display: none !important;
     }
 
-    #themes::after {
-        content: "" !important;
-        display: block !important;
-        width: 100% !important;
-        height: 12mm !important;
-        margin: 0 !important;
-        background: #000 !important;
-        border-radius: 8px !important;
-    }
-
-    /* Metadata */
+    /* Article metadata */
 
     header {
         display: block !important;
-        margin: 0 0 12mm 4em !important;
+
+        margin: 0 0 12mm 0 !important;
         padding: 0 !important;
-        max-width: 145mm !important;
 
         font-family: 'MyDidot', serif !important;
-        font-size: 14pt !important;
+        font-size: 9pt !important;
         line-height: 1.4 !important;
+
         color: #000 !important;
+        opacity: 1 !important;
     }
 
     header p {
         display: inline !important;
+
         margin: 0 !important;
         padding: 0 !important;
+
         font-family: inherit !important;
         font-size: inherit !important;
     }
+
+    /* Separators */
 
     header p.title::after,
     header p.date::after {
@@ -153,14 +125,20 @@
     /* Article */
 
     article {
-        margin: 0 0 0 4em !important;
+        margin: 0 0 0 30mm !important;
         padding: 0 !important;
-        max-width: 145mm !important;
+
+        width: auto !important;
+        max-width: 115mm !important;
 
         font-family: 'MyDidot', serif !important;
         font-size: 13pt !important;
-        line-height: 1.6 !important;
-        color: #111 !important;
+        line-height: 1.15 !important;
+
+        color: #000 !important;
+
+        opacity: 1 !important;
+        visibility: visible !important;
     }
 
     /* Headings */
@@ -171,29 +149,56 @@
     article h4,
     article h5,
     article h6 {
-        margin:
-            0 0 10mm -1.5em !important;
+        margin: 0 0 10mm -20mm !important;
+        padding: 0 !important;
 
         font-family: 'MyTitleFont', serif !important;
         font-size: 28pt !important;
         line-height: 1.2 !important;
+        font-weight: normal !important;
+
         color: #000 !important;
+        opacity: 1 !important;
+
+        break-after: avoid-page;
     }
 
     /* Paragraphs */
 
     article p {
-        margin: 0 0 6mm !important;
+        margin: 0 0 8mm 0 !important;
+        padding: 0 !important;
+
+        font-family: 'MyDidot', serif !important;
+        font-size: 13pt !important;
+        line-height: 1.15 !important;
+
+        orphans: 3;
+        widows: 3;
+    }
+
+    /* Odd paragraphs */
+
+    article > p:nth-of-type(odd) {
+        margin-left: 0 !important;
+    }
+
+    /* Even paragraphs */
+
+    article > p:nth-of-type(even) {
+        margin-left: 15mm !important;
     }
 
     /* Images */
 
     article img {
         display: block !important;
+
         max-width: 100% !important;
         height: auto !important;
+
         margin: 6mm 0 !important;
-        break-inside: avoid !important;
+
+        break-inside: avoid-page !important;
     }
-
-
+}
