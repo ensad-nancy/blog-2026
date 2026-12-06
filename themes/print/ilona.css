@@ -6,7 +6,11 @@
         
             @bottom-left-corner{
             content: counter(page);
-            margin-top:0;
+            margin-top: 0;
+            font-family: "Avara";
+            font-size: 5mm;
+            
+           
         
             }
     }
@@ -30,52 +34,42 @@ p.tags{
 }
 p.title{
     position: absolute;
-    font-size: 30pt;
-    margin-top: 15mm;
+    font-size: 45pt;
+    margin-top: 20mm;
     left: 10mm;
-
-    transform: rotate(-3deg) translateY(-50px);
-    background-color: rgb(183, 255, 0);
-    border: 1rem solid;
-    border-radius: 16px;
-    border-color: rgb(183, 255, 0);
+    color: rgb(56, 56, 56);
+    transform: rotate(-4deg) translateY(-50px);
+   
     
 }
 p.author{
     position: absolute;
-    font-size: 20pt;
-    margin-top: 58mm;
-    transform: rotate(-3deg) translateY(-50px);
-    border: 1rem solid;
-    border-radius: 16px;
-    background-color: rgb(230, 255, 167);
-    border-color: rgb(230, 255, 167);
-    /*margin-left: 15cm;*/
+    font-size: 40pt;
+    margin-top: 25mm;
+    transform: rotate(-4deg) translateY(-50px);
+    color: rgb(183, 183, 183) ;
     right:2%;
     
 }
 .date{
     position: absolute;
-    margin-top: 40mm;
+    margin-top: 35mm;
     left: 50%;
-    font-size: 20pt;
-    transform: rotate(-3deg) translateY(-50px);
-    background-color: rgb(205, 255, 78);
-    border: 1rem solid;
-    border-radius: 16px;
-    border-color: rgb(205, 255, 78);
+    font-size: 35pt;
+    transform: rotate(-4deg) translateY(-50px);
+    color: rgb(118, 118, 118);
 }
 
 article{
     position: absolute;
-    top: 25%;
+    top: 13%;
     margin-left: 20mm;
     margin-right: 20mm;
-    /*font-size: 14pt;*/
-    background-color:rgb(231, 255, 172) ;
+    font-size: 14pt;
+    background-color:rgb(192, 255, 34);
     border: 1rem solid;
     border-radius: 16px;
-    border-color: rgb(231, 255, 172);
+    border-color: rgb(192, 255, 34);
     
 }
 
@@ -83,6 +77,6 @@ img{
     position: absolute;
     max-height: 210px;
     right:5%;
-    top: 105%;
+    top: 110%;
     transform: rotate(-3deg) translateY(-50px);
 }
