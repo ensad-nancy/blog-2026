@@ -5,7 +5,7 @@ tags: ilovemycomputer
 preview: assets/images/ilovemycomputer.jpg
 ---
 
-# A new sense of purpose
+
 
 I had been asleep for almost four hours at that point, which was uncommon for this period of time. You had looked at me more than usual these past few months.
 I remember the night you bought the tickets. And then the next night you returned them. It was weird. I think that was the starting point.

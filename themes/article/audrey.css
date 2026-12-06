@@ -48,8 +48,8 @@ h1 {
     margin-bottom: 8px;
     margin-right: 2%;
     text-align: right;
-    background: 
-        linear-gradient(to bottom, white 0%,  rgb(220, 252, 242) 30%, rgb(201, 255, 237) 50%, rgb(220, 254, 243) 70%, white 100%); 
+    /* background: 
+        linear-gradient(to bottom, white 0%,  rgb(220, 252, 242) 30%, rgb(201, 255, 237) 50%, rgb(220, 254, 243) 70%, white 100%);  */
 }
 
 h2 {
@@ -117,7 +117,7 @@ header .title {
     margin-top: 2%;
     margin-bottom: 3%;
     font-family: "bbbsprat";
-    font-size: 60pt;
+    font-size: 55pt;
     color: aquamarine;
     -webkit-text-stroke: 1.75px black;
     line-height: 110%;

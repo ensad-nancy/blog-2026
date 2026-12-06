@@ -58,6 +58,7 @@ article {
     display: block;
     margin-left: 2%;
     margin-right: 2%;
+    margin-top: 5%;
     text-align: left;
     background-image:linear-gradient(to bottom, black, rgb(96, 206, 169) 70%, aquamarine 100%);
     background-clip: text;
@@ -78,8 +79,8 @@ h1 {
     margin-bottom: 20px;
     margin-right: 2%;
     text-align: right;
-     background: 
-        linear-gradient(to bottom, white 0%,  rgb(220, 252, 242) 30%, rgb(201, 255, 237) 50%, rgb(220, 254, 243) 70%, white 100%); 
+     /* background: 
+        linear-gradient(to bottom, white 0%,  rgb(220, 252, 242) 30%, rgb(201, 255, 237) 50%, rgb(220, 254, 243) 70%, white 100%);  */
 }
 
 h2 {
@@ -176,9 +177,9 @@ body > a {
     display: none;
 }
 p > img{
-    width: 50%;
-    height: 70%;
+    width: 35%;
+    height: 50%;
     float: left;
-    margin-right: 25px;
-    margin-bottom: 10px;
+    margin-right: 35px;
+    margin-bottom: 20px;
 }

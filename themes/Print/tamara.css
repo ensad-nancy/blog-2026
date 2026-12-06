@@ -11,21 +11,14 @@
 @page{
     margin: 15mm 10mm 15mm 10mm;
     background-image: url(../../articles/tamara/assets/images/grillepetite.jpg) ;
+  font-family:'chubi';
+  color: #4456ae;
+  font-size: x-small;
 
-    @bottom-left-corner{
-        content: var(--article-title);
-        writing-mode: vertical-rl;
-        text-orientation: mixed;
-        vertical-align: middle;
-        text-align: right;
-    }
 
-    @top-left-corner{
+    @bottom-center{
         content: var(--article-author);
-    }
     
-    @left-middle{
-        content: var(--article-date);
     }
 }    
 
@@ -93,11 +86,14 @@ header{
 
 .title{
     font-family: 'chubi';
+     color: #4456ae;
+
 }
 
 .author{
     position: relative;
     right:-28vw; 
+     color: #4456ae;
 }
 
 .date{
