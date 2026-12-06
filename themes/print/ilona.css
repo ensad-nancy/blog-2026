@@ -17,7 +17,7 @@
 }
 body {
     font-family:"Avara";
-    /*margin: 10mm;*/
+    
     
 }
 
@@ -34,7 +34,7 @@ p.tags{
 }
 p.title{
     position: absolute;
-    font-size: 45pt;
+    font-size: 50pt;
     margin-top: 20mm;
     left: 10mm;
     color: rgb(56, 56, 56);
@@ -44,8 +44,8 @@ p.title{
 }
 p.author{
     position: absolute;
-    font-size: 40pt;
-    margin-top: 25mm;
+    font-size: 45pt;
+    margin-top: 28mm;
     transform: rotate(-4deg) translateY(-50px);
     color: rgb(183, 183, 183) ;
     right:2%;
@@ -53,16 +53,16 @@ p.author{
 }
 .date{
     position: absolute;
-    margin-top: 35mm;
+    margin-top: 40mm;
     left: 50%;
-    font-size: 35pt;
+    font-size: 40pt;
     transform: rotate(-4deg) translateY(-50px);
     color: rgb(118, 118, 118);
 }
 
 article{
     position: absolute;
-    top: 13%;
+    top: 20%;
     margin-left: 20mm;
     margin-right: 20mm;
     font-size: 14pt;
