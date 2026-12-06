@@ -1,3 +1,131 @@
-body{
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    }
+@font-face {
+  font-family: "tremplin";
+  src: url("../../articles/maxence/assets/fonts/tremplinregular.otf");
+}
+
+@font-face {
+  font-family: "lsvg";
+  src: url("../../articles/maxence/assets/fonts/LS-VG5000-BoldShifted.otf");
+}
+
+@page {
+  size: A4;
+  margin: 15mm 15mm 20mm 15mm; 
+
+  @bottom-center {
+    content: counter(page);
+    font-family: "lsvg"; 
+    font-size: 14pt;
+    color: #102D50;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: block; 
+  margin: 0;
+  padding: 0;
+  font-family: "tremplin";
+  font-size: 12pt;
+  line-height: 1.5;
+  color: #102D50;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact; 
+}
+
+body > a,
+#themes,
+body::before {
+  display: none;
+}
+
+header {
+  margin-bottom: 0.4cm;
+  padding: 0.25cm 1cm; 
+  line-height: 1.2; 
+  text-align: center;
+  background: #FFB98A;
+  border: 3pt solid #102D50;
+  break-inside: avoid; 
+}
+
+.title {
+  margin: 0 0 0.15cm;
+  font-family: "lsvg";
+  font-weight: normal;
+  font-size: 20pt; 
+  line-height: 1.1;
+  white-space: nowrap; 
+  text-transform: uppercase;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 3pt;
+  margin: 0.1cm auto 0;
+  background: #102D50;
+}
+
+.date {
+  display: inline-block;
+  margin: 0 0.3cm 0 0;
+}
+
+.tag {
+  display: inline-block;
+  padding: 1pt 6pt;
+  background: #102D50;
+  color: #FFFFFF;
+}
+
+article {
+  padding: 1cm 2.5cm; 
+  border: 3pt solid #102D50;
+  box-decoration-break: clone; 
+  -webkit-box-decoration-break: clone;
+}
+
+article::before {
+  content: "";
+  display: block;
+  width: 24%;
+  height: 2.5cm; 
+  margin-bottom: 0.6cm;
+  border-bottom: 4pt solid #102D50; 
+  background: url("../../articles/maxence/assets/images/chat.svg") left bottom / contain no-repeat;
+}
+
+article h1,
+article h2,
+article h3 {
+  font-family: "lsvg";
+  font-weight: normal;
+  text-transform: uppercase;
+  break-after: avoid; 
+}
+
+article p {
+  max-width: none;
+  margin: 0 0 0.4cm;
+  orphans: 3; 
+  widows: 3;  
+}
+
+article p:first-of-type::first-letter {
+  float: left;
+  margin: 0 0.2cm 0 0;
+  font-family: "lsvg";
+  font-size: 40pt;
+  line-height: 0.8;
+  color: #FFB98A;
+  -webkit-text-stroke: 1.5pt #102D50;
+}
+
+article img {
+  display: none;
+}
