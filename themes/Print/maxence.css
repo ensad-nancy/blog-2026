@@ -10,11 +10,12 @@
 
 @page {
   size: A4;
-  margin: 2cm;
+  margin: 15mm 15mm 20mm 15mm; 
 
   @bottom-center {
     content: counter(page);
-    font-family: "Barlow";
+    font-family: "lsvg"; 
+    font-size: 14pt;
     color: #102D50;
   }
 }
@@ -24,14 +25,15 @@
 }
 
 body {
+  display: block; 
   margin: 0;
+  padding: 0;
   font-family: "tremplin";
-  font-size: 11pt;
-  line-height: 1.4;
+  font-size: 12pt;
+  line-height: 1.5;
   color: #102D50;
-  background: #FFFFFF;
   print-color-adjust: exact;
-  -webkit-print-color-adjust: exact;
+  -webkit-print-color-adjust: exact; 
 }
 
 body > a,
@@ -41,19 +43,22 @@ body::before {
 }
 
 header {
-  margin-bottom: 1cm;
-  padding: 1cm;
+  margin-bottom: 0.4cm;
+  padding: 0.25cm 1cm; 
+  line-height: 1.2; 
   text-align: center;
   background: #FFB98A;
   border: 3pt solid #102D50;
-  break-inside: avoid;
+  break-inside: avoid; 
 }
 
 .title {
-  margin: 0 0 0.5cm;
+  margin: 0 0 0.15cm;
   font-family: "lsvg";
   font-weight: normal;
-  font-size: 26pt;
+  font-size: 20pt; 
+  line-height: 1.1;
+  white-space: nowrap; 
   text-transform: uppercase;
 }
 
@@ -61,34 +66,38 @@ header {
   content: "";
   display: block;
   width: 60%;
-  height: 4pt;
-  margin: 0.2cm auto 0;
+  height: 3pt;
+  margin: 0.1cm auto 0;
   background: #102D50;
 }
 
 .date {
-  margin: 0 0 0.5cm;
+  display: inline-block;
+  margin: 0 0.3cm 0 0;
 }
 
 .tag {
   display: inline-block;
-  padding: 2pt 6pt;
+  padding: 1pt 6pt;
   background: #102D50;
   color: #FFFFFF;
 }
 
 article {
-  padding: 1cm;
+  padding: 1cm 2.5cm; 
   border: 3pt solid #102D50;
+  box-decoration-break: clone; 
+  -webkit-box-decoration-break: clone;
 }
 
 article::before {
   content: "";
   display: block;
   width: 24%;
-  height: 4pt;
+  height: 2.5cm; 
   margin-bottom: 0.6cm;
-  background: #102D50;
+  border-bottom: 4pt solid #102D50; 
+  background: url("../../articles/maxence/assets/images/chat.svg") left bottom / contain no-repeat;
 }
 
 article h1,
@@ -97,16 +106,26 @@ article h3 {
   font-family: "lsvg";
   font-weight: normal;
   text-transform: uppercase;
-  break-after: avoid;
+  break-after: avoid; 
 }
 
 article p {
-  orphans: 3;
-  widows: 3;
+  max-width: none;
+  margin: 0 0 0.4cm;
+  orphans: 3; 
+  widows: 3;  
+}
+
+article p:first-of-type::first-letter {
+  float: left;
+  margin: 0 0.2cm 0 0;
+  font-family: "lsvg";
+  font-size: 40pt;
+  line-height: 0.8;
+  color: #FFB98A;
+  -webkit-text-stroke: 1.5pt #102D50;
 }
 
 article img {
   display: none;
-  max-width: 100%;
-  break-inside: avoid;
 }
