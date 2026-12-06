@@ -1,6 +1,6 @@
 @media print {
     @page{
-        margin: 5mm;
+        margin: 10mm;
         
         size:A4;
         
@@ -63,8 +63,8 @@ p.author{
 article{
     position: absolute;
     top: 20%;
-    margin-left: 20mm;
-    margin-right: 20mm;
+    margin-left: 15mm;
+    margin-right: 15mm;
     font-size: 14pt;
     background-color:rgb(192, 255, 34);
     border: 1rem solid;
@@ -74,9 +74,5 @@ article{
 }
 
 img{
-    position: absolute;
-    max-height: 210px;
-    right:5%;
-    top: 110%;
-    transform: rotate(-3deg) translateY(-50px);
+display: none;
 }
