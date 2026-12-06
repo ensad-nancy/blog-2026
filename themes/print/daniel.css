@@ -1,0 +1,163 @@
+
+@font-face {
+    font-family: "Jacquard 12";
+    src: url("../../articles/daniel/assets/fonts/Archivo,Jacquard_12/Jacquard_12/Jacquard12-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Instrument Sans";
+    src: url("../../articles/daniel/assets/fonts/Instrument_Sans/InstrumentSans-VariableFont_wdth,wght.ttf") format("truetype");
+    font-weight: 100 900;
+}
+
+
+@page {
+  size: A4;
+  margin: 20mm;
+}
+
+@media print {
+
+    body {
+    font-family: inherit;
+    }
+
+    header .title,
+    article h1,
+    article h2,
+    article h3 {
+    font-family: "Jacquard 12", serif;
+    }
+
+    body {
+        font-family: "Instrument Sans", sans-serif;
+    }
+
+    h1, h2, h3 {
+        font-family: "Jacquard 12", serif;
+        font-weight: 400;
+    }
+
+    p, span, footer, strong, a {
+        font-family: "Instrument Sans", sans-serif;
+    }
+
+
+  body {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    background: white;
+    color: black;
+  }
+
+  article p {
+    text-align: justify;
+  }
+
+  body > a,
+  #themes {
+    display: none;
+  }
+
+  header {
+    display: block;
+    margin: 0 0 20px;
+    padding: 0;
+    background: none;
+    border: none;
+    box-shadow: none;
+    color: black;
+  }
+
+  header .title {
+    color: black;
+    text-shadow: none;
+  }
+
+  article {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+
+    background: radial-gradient(
+    ellipse 65% 45% at center,
+    rgba(238, 255, 0, 0.65) 0%,
+    rgba(238, 255, 0, 0.3) 45%,
+    transparent 100%
+) !important;
+
+background-size: 10% 25%;
+background-position: center;
+background-repeat: no-repeat;
+
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+    border: none;
+    box-shadow: none;
+    color: black;
+  }
+
+  header,
+  article {
+    text-shadow: none;
+  }
+
+  article img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  h1, h2, h3, img, blockquote {
+    break-inside: avoid;
+  }
+
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+
+  body {
+    position: relative;
+}
+
+/*watermark*/
+
+article {
+    position: relative;
+}
+
+article::before {
+    content: "Blog des étudiant·es de l'ensad \A Nancy Communication";
+    white-space: pre;
+    text-align: center;
+    line-height: 1.2;
+
+    position: fixed;
+    top: 50%;
+    left: 53%;
+    transform: translate(-50%, -50%) rotate(-35deg);
+
+    font-family: "Jacquard 12", serif;
+    font-size: 50pt;
+    font-weight: 400;
+
+    color: #000;
+    opacity: 0.35;
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+article > * {
+    position: relative;
+    z-index: 1;
+}
+
+}
