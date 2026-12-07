@@ -1,6 +1,6 @@
 ---
 title: (en partie)
-date: 2026-09-21
+date: 2026-09-28
 
 ---
 #(en partie)
