@@ -12,7 +12,7 @@
 
   @page {
     size: var(--width) var(--height);
-    /* gauche et droite à 0 : la bande occupe toute la largeur, les marges du texte sont sur l'article */
+   
     margin: var(--margin-y) 0 calc(var(--band-height) + var(--band-gap) + var(--band-lift)) 0;
 
     @top-left {
@@ -30,7 +30,7 @@
       padding-right: var(--margin-x);
     }
 
-    /* La bande jaune est dans la marge du bas de chaque page */
+    
     @bottom-center {
       content: "";
       width: 100%;
