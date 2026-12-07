@@ -21,7 +21,7 @@ Qui est une pureté graphique jamais égalée auparavant et qu’on remplace par
 Je propose d’arrêter cette censure autour du 2 cursif ; j’imagine ça par une proposition de loi qui pourrait être votée à l’Assemblée nationale et qui, je trouve, aurait un fort intérêt dans l’actualité, et qui est un problème CONSTATÉ dans nos écoles et qui, je trouve, en devient la priorité dans l’enseignement...
 Première mesure : tout devoir donné qui est rédigé à l’ordinateur devra être rédigé par la famille de caractères Zapfino, qui donne une certaine élégance et exigence aux devoirs donnés aux élèves et qui, de plus, respecte l’écriture cursive sur le 2 ; bien entendu, elle est déjà installée sur tout type d’ordinateur ne dépassant pas les 15 ans (c’est sourcé).
 
-- Seconde mesure : chaque devoir devra être rédigé à la plume ou, pour les personnes utilisant un ordinateur, cela devra être rédigé en Zapfino (pas de justification supplémentaire, merci). 
+- Première mesure : chaque devoir devra être rédigé à la plume ou, pour les personnes utilisant un ordinateur, cela devra être rédigé en Zapfino (pas de justification supplémentaire, merci). 
 
 Troisième mesure, qui n’en est pas vraiment une : est-ce que la boucle du « deux » est aussi parfaite que la spirale de Fibonacci ? (je pose la question.) 
 
