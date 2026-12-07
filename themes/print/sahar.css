@@ -34,7 +34,7 @@ background-position: -95mm -15mm;
     text-align: left;
     vertical-align: middle;
     padding-left: 5mm;
-    font-size: 12pt;
+    font-size: 15pt;
     font-weight: bold;
     color: white;
 }
@@ -43,7 +43,7 @@ background-position: -95mm -15mm;
     content: var(--article-author);
     text-align: left;
     vertical-align: middle;
-    font-size: 12pt;
+    font-size: 15pt;
     font-weight: bold;
     color: white;
 }
@@ -55,7 +55,7 @@ background-position: -95mm -15mm;
         content: var(--article-title);
         text-align: right;
         vertical-align: middle;
-        font-size: 16pt;
+        font-size: 15pt;
         font-weight: bold;
         color: white;
     }
@@ -216,7 +216,7 @@ article img {
         content: var(--article-author);
         text-align: center;
         vertical-align: middle;
-        font-size: 12pt;
+        font-size: 15pt;
         font-weight: bold;
         color: white;
     }
