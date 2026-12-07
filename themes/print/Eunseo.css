@@ -1,0 +1,487 @@
+
+
+@font-face {
+    font-family: 'DungGeunMo';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/DungGeunMo.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+@page {
+    size: A4 portrait;
+    margin: 3mm 4mm 4mm ;
+}
+
+
+
+
+@media print {
+    html,
+    body {
+    color: #ff1493;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    }
+
+    html,
+    body,
+    * {
+        font-family: 'DungGeunMo', monospace;
+        box-sizing: border-box;
+    }
+
+    body {
+        padding-top: 0;
+        position: relative;
+        isolation: isolate;
+    }
+
+
+
+
+
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+
+        background-image:
+            url("https://i.postimg.cc/zfft9ZCV/image.png"),
+            url("https://i.postimg.cc/zfft9ZCV/image.png"),
+            url("https://i.postimg.cc/zfft9ZCV/image.png"),
+            url("https://i.postimg.cc/zfft9ZCV/image.png"),
+            url("https://i.postimg.cc/zfft9ZCV/image.png"),
+            url("https://i.postimg.cc/zfft9ZCV/image.png");
+
+        background-repeat: no-repeat;
+
+        background-size:
+            80mm,
+            44mm,
+            130mm,
+            38mm,
+            52mm,
+            46mm;
+
+        background-position:
+            4% 8%,
+            83% 18%,
+            68% 48%,
+            5% 68%,
+            88% 83%,
+            25% 97%;
+
+        opacity: 0.35;
+    }
+
+
+
+    body > header,
+    body > article {
+        position: relative;
+        z-index: 1;
+    }
+
+
+
+
+    body,
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    span,
+    a,
+    label,
+    footer {
+        color: #ff1493;
+    }
+
+
+
+
+    body > a {
+        display: none;
+    }
+
+
+
+
+    #themes {
+        display: none !important;
+    }
+
+
+
+
+    body > header {
+        position: relative;
+
+        margin-top: 65mm;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        text-align: left;
+
+        padding: 60px 15px 5px;
+    }
+
+
+
+    body > header::before {
+        content: "Blog des étudiant·es de l'ensad Nancy Communication";
+
+        position: absolute;
+        top: -65mm;
+        left: 0%;
+
+        width: 90%;
+
+        text-align: left;
+
+        font-family: 'DungGeunMo', monospace;
+        font-size: 50px;
+        font-weight: bold;
+        line-height: 1.5;
+
+        color: #ff91ca;
+
+        text-shadow:
+            1px 1px 0 #e12080,
+            2px 2px 0 #e12e88,
+            3px 3px 0 #be1a6c,
+            4px 4px 0 #91094d,
+            5px 5px 0 rgba(90, 40, 70, 0.2);
+    }
+
+
+    body > header::after {
+        content: "Ce blog rassemble les écrits des étudiant·es de 3e année du département communication de l'ensad Nancy. Il est développé et alimenté dans le cadre d'un cours mené conjointement par Chloé Delchini et Quentin Astié. En cours de construction ...";
+
+        position: absolute;
+        top: -25mm;
+        left: 0;
+
+        width: 180mm;
+        padding: 0;
+
+        text-align: left;
+
+        font-family: 'DungGeunMo', monospace;
+        font-size: 18px;
+        line-height: 1.8;
+
+        color: #ff1493;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+
+
+
+    body > header .title {
+        width: 100%;
+
+        margin: 0 0 15px;
+        padding: 0;
+
+        text-align: left;
+
+        font-size: 24px;
+        line-height: 1.4;
+
+        color: #df70ad;
+
+        text-shadow: 2px 2px 0 #f9d5e9;
+    }
+
+
+
+
+    body > header .date {
+        display: block;
+        width: fit-content;
+
+        margin: 0 0 15px;
+        padding: 5px 9px;
+
+        text-align: left;
+
+        color: #578bb0;
+        background: #e7f5ff;
+
+        border: 1px dashed #8dcfff;
+
+        font-size: 12px;
+    }
+
+
+
+
+    body > header .tags {
+        display: flex;
+        flex-wrap: wrap;
+
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        width: 100%;
+
+        gap: 7px;
+        margin: 10px 0 0;
+
+        text-align: left;
+    }
+
+    body > header .tag {
+        display: inline-block;
+
+        margin: 0;
+        padding: 5px 9px;
+
+        color: #a34e83;
+        background: #fffafd;
+
+        border: 1px solid #f4b6dc;
+        border-radius: 3px;
+
+        font-size: 11px;
+        text-align: left;
+    }
+
+
+
+
+    body > article {
+        margin-top: 0;
+
+        /* 좌우는 좁게, 위아래는 넉넉하게 */
+        padding: 7mm 8px 3mm;
+
+        text-align: left;
+
+        overflow-wrap: anywhere;
+    }
+
+
+
+
+    body > article * {
+        text-align: left;
+    }
+
+    body > article h1 {
+        margin: 0 0 26px;
+        padding: 0 0 12px;
+
+        color: #d967a7;
+
+        font-size: 23px;
+        line-height: 1.5;
+    }
+
+    body > article h2 {
+        margin: 30px 0 24px;
+        padding: 0;
+
+        color: #5799c6;
+        font-size: 18px;
+
+        line-height: 1.6;
+        border: none;
+    }
+
+    body > article h3 {
+        margin: 24px 0 18px;
+        padding: 0;
+
+        font-size: 16px;
+        line-height: 1.6;
+
+        border: none;
+    }
+
+
+
+
+    body > article p {
+        margin: 0 0 28px;
+        padding: 0;
+
+        color: #432837 !important;
+
+        font-size: 15px;
+        line-height: 2.1;
+
+        text-align: left;
+
+        orphans: 1;
+        widows: 1;
+    }
+
+
+
+
+    body > article::after {
+        content: "Le thème : Eunseo";
+
+        display: block;
+        width: 100%;
+
+        margin-top: 15mm;
+        padding: 0 10mm 5mm 0;
+
+        text-align: right;
+
+        font-family: 'DungGeunMo', monospace;
+        font-size: 13px;
+
+        color: #63dcc8;
+    }
+
+ 
+
+body > article {
+    margin-top: 0;
+
+padding: 7mm 8px 3mm !important;
+
+    text-align: left;
+    overflow-wrap: anywhere;
+
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+}
+
+
+body > article img {
+    display: block;
+
+    width: 120mm !important;
+    height: 80mm !important;
+
+    max-width: 100% !important;
+
+    object-fit: contain;
+    object-position: left center;
+
+    margin: 20px 0 30px;
+} 
+
+
+@media (max-width: 600px) {
+
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px;
+    }
+
+    body > a {
+        align-self: flex-start;
+        margin: 0 0 12px;
+    }
+
+    body > header {
+        order: 1;
+        position: relative;
+        left: auto;
+        top: auto;
+
+        width: 100%;
+        height: auto;
+        min-height: 130px;
+
+        margin: 0;
+        padding: 20px;
+
+        border-radius: 30px 30px 0 0;
+    }
+
+    #themes {
+        order: 2;
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+
+        width: 100%;
+        height: auto;
+
+        margin: 0;
+        padding: 15px;
+
+        display: flex;
+        flex-direction: column;
+
+        border-radius: 0;
+    }
+
+    #themes legend {
+        padding-left: 5px;
+    }
+
+    #themes legend::before {
+        font-size: 20px;
+    }
+
+    #themes > div {
+        width: 100%;
+        padding-left: 5px;
+        font-size: 16px;
+        gap: 8px;
+    }
+
+    body > article {
+        order: 3;
+        position: relative;
+        top: auto;
+        left: auto;
+
+        width: 100%;
+        height: auto;
+        min-height: 500px;
+        max-height: none;
+
+        margin: 0 0 20px;
+        padding: 20px;
+
+        border-top: 0;
+        border-radius: 0 0 30px 30px;
+    }
+
+    body > article img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    body > article h1 {
+        font-size: 20px;
+    }
+
+    body > article h2 {
+        font-size: 16px;
+    }
+
+}
+body p.author {
+    font-family: 'DungGeunMo', monospace;
+    font-size: 18px ;
+    color: #b94681d6 ;
+    font-weight: bold;
+    margin: 10px 0 20px;
+    text-align: left;
+    
+}
+

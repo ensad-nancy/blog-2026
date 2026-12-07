@@ -1,0 +1,78 @@
+@media print {
+    @page{
+        margin: 10mm;
+        
+        size:A4;
+        
+            @bottom-left-corner{
+            content: counter(page);
+            margin-top: 0;
+            font-family: "Avara";
+            font-size: 5mm;
+            
+           
+        
+            }
+    }
+}
+body {
+    font-family:"Avara";
+    
+    
+}
+
+#themes{
+    display: none;
+}
+
+a{
+    display: none;
+}
+
+p.tags{
+    display: none;
+}
+p.title{
+    position: absolute;
+    font-size: 50pt;
+    margin-top: 20mm;
+    left: 10mm;
+    color: rgb(56, 56, 56);
+    transform: rotate(-4deg) translateY(-50px);
+   
+    
+}
+p.author{
+    position: absolute;
+    font-size: 45pt;
+    margin-top: 28mm;
+    transform: rotate(-4deg) translateY(-50px);
+    color: rgb(183, 183, 183) ;
+    right:2%;
+    
+}
+.date{
+    position: absolute;
+    margin-top: 40mm;
+    left: 50%;
+    font-size: 40pt;
+    transform: rotate(-4deg) translateY(-50px);
+    color: rgb(118, 118, 118);
+}
+
+article{
+    position: absolute;
+    top: 20%;
+    margin-left: 15mm;
+    margin-right: 15mm;
+    font-size: 14pt;
+    background-color:rgb(192, 255, 34);
+    border: 1rem solid;
+    border-radius: 16px;
+    border-color: rgb(192, 255, 34);
+    
+}
+
+img{
+display: none;
+}
