@@ -5,11 +5,39 @@
     --margin-y: 0.9cm;
     --width: 210mm;
     --height: 297mm;
+    --band-height: 85px;  
+    --band-gap: 20pt;    
+    --band-lift: 70pt;  
   }
 
   @page {
     size: var(--width) var(--height);
-    margin: 0;
+    /* gauche et droite à 0 : la bande occupe toute la largeur, les marges du texte sont sur l'article */
+    margin: var(--margin-y) 0 calc(var(--band-height) + var(--band-gap) + var(--band-lift)) 0;
+
+    @top-left {
+      content: counter(page) "/" counter(pages);
+      font-family: "Karrik", serif;
+      font-size: 11px;
+      font-feature-settings: "smcp", "c2sc" !important;
+      padding-left: calc(var(--margin-x) * 1.7);
+    }
+
+    @top-right {
+      content: var(--article-title);
+      font-family: "Karrik", serif;
+      font-size: 11px;
+      padding-right: var(--margin-x);
+    }
+
+    /* La bande jaune est dans la marge du bas de chaque page */
+    @bottom-center {
+      content: "";
+      width: 100%;
+      background:
+        url("Screenshot 2026-12-07 at 02.11.06.png") left 0 bottom calc(var(--band-lift) + (var(--band-height) - 70px) / 2) / auto 80px repeat-x,
+        linear-gradient(#ffff80, #ffff80) left 0 bottom var(--band-lift) / 100% var(--band-height) no-repeat;
+    }
   }
 
   @font-face {
@@ -27,7 +55,7 @@
     height: auto;
     overflow: visible;
     margin: 0;
-    padding: var(--margin-y) var(--margin-x) var(--margin-y) calc(var(--margin-x) * 1.7);
+    padding: 0;
     box-sizing: border-box;
     font-family: "Karrik", serif;
     font-size: 20pt;
@@ -35,11 +63,15 @@
     background-color: rgb(255, 255, 255);
   }
 
+
   body > *:not(article) {
     display: none;
   }
 
   article {
+    padding-left: calc(var(--margin-x) * 1.7 + 1.5cm);
+    padding-right: calc(var(--margin-x) + 1.5cm);
+    box-sizing: border-box;
     height: auto;
     overflow: visible;
     text-align: left;
@@ -58,16 +90,5 @@
 
   img {
     display: none !important;
-  }
-
-  body::after {
-    content: "";
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 85px;
-    background: #ffff80 url("endad-en-lutte.png") left center / 1480px 80px repeat-x;
-    pointer-events: none;
   }
 }
