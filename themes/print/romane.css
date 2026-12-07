@@ -1,46 +1,70 @@
 @page {
   size: A4;
+  margin: 5mm;
+
+  /* on vide les marges pour que Chrome n'y mette pas son texte */
+  @top-left { content: ""; }
+  @top-center { content: ""; }
+  @top-right { content: ""; }
+  @bottom-left { content: ""; }
+  @bottom-center { content: ""; }
+
+  /* pagination en bas à droite, même style que les tags */
+  @bottom-right {
+  content: "page " counter(page) " sur " counter(pages);
+  font-family: "DM Mono", "Courier New", monospace;
+  font-size: 10pt;
+  font-weight: 700;
+  color: #c8283c;
+  text-align: right;
+  vertical-align: middle;
+}
+}
+
+html, body {
   margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 body {
   position: relative;
-  box-sizing: border-box;
-  width: 210mm;
-  padding-top: 10mm;
+  padding-top: 6mm;
   background: none;
 }
 
+/* fond : remplit la zone entre les marges, bords nets */
 body::before {
   content: "";
-  display: block;
   position: fixed;
   top: 0;
   left: 0;
-  width: 210mm;
-  height: 297mm;
+  width: 100%;
+  height: 100%;
   z-index: -1;
-  background-image: linear-gradient(rgba(255, 246, 242, 0.4), rgba(255, 246, 242, 0.4)), url("../../articles/romane/assets/images/fond-lace-4.jpg");
+  background-image: url("../../articles/romane/assets/images/fond-lace-6.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
-
 
 a[href="index.php"],
 #themes {
   display: none;
 }
 
+/* ---------- haut de l'arche : titre, date, tags ---------- */
 header {
   position: static;
-  width: 174mm;
-  margin: 0 0 0 18mm;
-  padding: 34mm 14mm 4mm;
+  width: 156mm;
+  margin: 0 auto;
+  padding: 30mm 14mm 4mm;
   box-sizing: border-box;
   text-align: center;
-  background: rgba(255, 246, 242, 0.55);
-  border-radius: 87mm 87mm 0 0;
+  background: white;
+  border-radius: 78mm 78mm 0 0;
+  box-shadow: 0 0 14px 8px white;           /* bordure floue */
 }
 header .title {
   font-family: "OldStandard", Georgia, serif;
@@ -67,21 +91,21 @@ header .tags {
   color: #c8283c;
 }
 
+/* ---------- texte ---------- */
 article {
   position: static;
   float: none;
-  width: 174mm;
+  width: 156mm;
   height: auto;
   min-height: 150mm;
   overflow: visible;
-  margin: 0 0 0 18mm;
-  padding: 12mm 14mm;
+  margin: 0 auto;
+  padding: 10mm 14mm;
   box-sizing: border-box;
   text-align: center;
-  background: rgba(255, 246, 242, 0.55);
+  background: white;
   border-radius: 0;
-  box-shadow: none;
-
+  box-shadow: 0 0 14px 8px white;           /* bordure floue */
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -110,15 +134,16 @@ article::after {
   color: #c8283c;
 }
 
+/* ---------- image : entière, centrée, sans contour ---------- */
 article p:has(> img) {
   float: none;
   width: fit-content;
   max-width: 100%;
   margin: 0 auto 8mm;
-  padding: 3mm;
+  padding: 0;
   box-sizing: border-box;
-  background: white;
-  box-shadow: 0 0 14px 8px white;
+  background: none;
+  box-shadow: none;
   break-inside: avoid;
 }
 article p:has(> img) img {

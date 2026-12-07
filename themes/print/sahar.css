@@ -1,25 +1,223 @@
+@page {
+    size: A4 portrait;
+ /*    margin: 15mm 5mm 10mm 5mm; */
 
-@page{
-    margin: 0cm;}
+    background-image: url("../../articles/sahar/assets/images/Artboard 1.png");
+    background-size: 210mm 297mm;
+/* background-position: -5mm -15mm; */
+margin: 15mm 5mm 10mm 95mm;
+background-position: -95mm -15mm;
+    background-repeat: no-repeat;
+
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+
+  /*   @top-left {
+        content: var(--article-date) " | " var(--article-theme);
+        text-align: left;
+        vertical-align: middle;
+        font-size: 16pt;
+        font-weight: bold;
+        color: white;
+    }
+
+    @top-center {
+        content: var(--article-author);
+        text-align: center;
+        vertical-align: middle;
+        font-size: 16pt;
+        font-weight: bold;
+        color: white;
+    }
+ */@top-left-corner {
+    content: var(--article-date) " | " var(--article-theme);
+    text-align: left;
+    vertical-align: middle;
+    padding-left: 5mm;
+    font-size: 15pt;
+    font-weight: bold;
+    color: white;
+}
+
+@top-left {
+    content: var(--article-author);
+    text-align: left;
+    vertical-align: middle;
+    font-size: 15pt;
+    font-weight: bold;
+    color: white;
+}
+
+@top-center {
+    content: none;
+}
+    @top-right {
+        content: var(--article-title);
+        text-align: right;
+        vertical-align: middle;
+        font-size: 15pt;
+        font-weight: bold;
+        color: white;
+    }
+
+    @bottom-right {
+        content: counter(page) "/" counter(pages);
+        text-align: right;
+        vertical-align: middle;
+        font-size: 10pt;
+        font-weight: bold;
+        color: white;
+    }
+}
+
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: auto !important;
+    min-width: 0 !important;
+    height: auto !important;
+
+    overflow: visible !important;
+    background: transparent !important;
+
+    color: white;
+
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+}
+
 
 article {
-       position: fixed ; top: 40px;
-       margin: 150px;
-       text-align: right;
-      direction: rtl;}
-a{display: none;}
+    position: static !important;
+    display: block !important;
+
+    width: auto !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+
+    margin: 0 !important;
+    padding: 0 3mm 0 0;
+
+    text-align: right;
+    direction: ltr;
+
+    height: auto !important;
+    overflow: visible !important;
+    overflow-wrap: break-word;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14pt;
+    color: white;
+}
 
 
-#themes{
+article h1,
+article h2,
+article h3 {
+    margin-top: 0;
+    margin-bottom: 4mm;
+    color: white;
+}
+
+
+article p {
+    margin: 0;
+
+    line-height: 1.1;
+    letter-spacing: -0.2px;
+    word-spacing: -0.5px;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14pt;
+    color: white;
+}
+
+
+article::before {
+    content: "";
+    float: left;
+
+    width: 95mm;
+    height: 257mm;
+
+    shape-outside: polygon(
+        0mm 0mm,
+        10mm 0mm,
+        11mm 5mm,
+        14mm 15mm,
+        19mm 25mm,
+        23mm 35mm,
+        29mm 45mm,
+        35mm 55mm,
+        42mm 65mm,
+        50mm 75mm,
+        58mm 85mm,
+        66mm 95mm,
+        72mm 105mm,
+        76mm 115mm,
+        80mm 125mm,
+        82mm 135mm,
+        83mm 145mm,
+        83mm 155mm,
+        83mm 165mm,
+        81mm 175mm,
+       78mm 185mm,
+75mm 195mm,
+70mm 205mm,
+62mm 215mm,
+50mm 225mm,
+35mm 230mm,
+15mm 235mm,
+6mm 240mm,
+6mm 245mm,
+12mm 257mm,
+0mm 257mm
+    );
+
+    shape-margin: 8mm;
+}
+
+
+header {
+    display: none !important;
+}
+
+
+a {
     display: none;
 }
 
-body { 
-    background-image: url("../../articles/sahar/assets/images/arbre.jpg");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
 
+#themes {
+    display: none;
+}
+
+
+article img {
+    display: none;
+}
+
+@page :first {
+    margin: 15mm 5mm 10mm 5mm;
+    background-position: -5mm -15mm;
+
+    @top-left-corner {
+        content: none;
+    }
+
+    @top-left {
+        content: var(--article-date) " | " var(--article-theme);
+        text-align: left;
+    }
+
+    @top-center {
+        content: var(--article-author);
+        text-align: center;
+        vertical-align: middle;
+        font-size: 15pt;
+        font-weight: bold;
+        color: white;
+    }
 }

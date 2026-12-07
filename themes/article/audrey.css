@@ -48,6 +48,8 @@ h1 {
     margin-bottom: 8px;
     margin-right: 2%;
     text-align: right;
+    /* background: 
+        linear-gradient(to bottom, white 0%,  rgb(220, 252, 242) 30%, rgb(201, 255, 237) 50%, rgb(220, 254, 243) 70%, white 100%);  */
 }
 
 h2 {
@@ -63,8 +65,8 @@ h2 {
 #themes{
     margin-top: 15px;
     position:fixed;
-    left: 9%;
-    top: 0;
+    left: 6%;
+    top: 2%;
     height: 100%;
     font-family:"azeret";
     color: white;
@@ -75,6 +77,7 @@ h2 {
     flex-direction: column;
     align-items: center;
     gap: 3px;
+    
 }
 
 #themes label {
@@ -88,7 +91,7 @@ h2 {
 #themes label:hover{
     background-color: aquamarine;
     /* font-size: 25pt; */
-    transform: scale(1.2);
+    transform: scale(1.5);
 } 
 
 
@@ -114,9 +117,9 @@ header .title {
     margin-top: 2%;
     margin-bottom: 3%;
     font-family: "bbbsprat";
-    font-size: 60pt;
+    font-size: 55pt;
     color: aquamarine;
-    -webkit-text-stroke: 2px black;
+    -webkit-text-stroke: 1.75px black;
     line-height: 110%;
 }
 
@@ -138,12 +141,16 @@ body > a:hover{
 body > a::first-letter {
     font-size: 110px;
 } 
-body .author{
+.author{
     font-size: 10pt;
     font-family: "azeret italic";
-    text-align: right;
-    margin-right: 3%;
+    text-align: left;
+    margin-left: 30%;
+    margin-top: -2%;
+    margin-bottom: 4%;
+
 }
+
 p > img{
     width: 50%;
     height: 70%;

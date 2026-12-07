@@ -20,21 +20,37 @@
 }
 
 @page{
-    margin:3mm;
+    margin:7mm;
     size:A4;
-    @top-right-corner{content:var(--article-title)}
+    @bottom-left-corner{
+        content: counter(page); 
+        font-family:"Freud";
+        font-size:15pt ;
+        color: rgb(67, 58, 74);
+        margin-top:0;
+    }
+    @top-right{
+        content: var(--article-author);
+        color:  rgb(234, 205, 171);
+        margin-left:0;
+    }
+    @bottom-center{
+        content: var(--article-title);
+        color:  rgb(234, 205, 171);
+        margin-left:0;
+    }
 }
 
 body{font-family:"Aquifer";
     margin: 20%;
     color: rgb(67, 58, 74);
-    /*background-color: rgb(234, 205, 171);*/
     background-image: image-set("../../articles/natasha/assets/images/20261122_2226024.png");
     background-size: 125%;
     background-position: center;
 }
 
 a{
+    color: rgb(67, 58, 74);
     font-family: "Freud";
     font-size: 150px;
     position: absolute;
@@ -84,4 +100,12 @@ header{
     position: absolute;
     top: 150px;
     color: rgb(234, 205, 171);
+}
+
+.title{
+    display:none;
+}
+
+.author{
+    display:none;
 }

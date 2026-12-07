@@ -4,7 +4,7 @@ date: 2026-11-07
 tags: letters, weirdo
 ---
 
-# KO
+
 
 I always found it interesting how, in my head, every letter has some kind of weird emotional attribute attached to it. It isn't anything too specific. It's just that, for example, when I see the letter “K”, I feel anxious, threatened for some reason. “O”, on the other hand, has a nice flow and a certain peacefulness to it. I like it.
 I started thinking about why that might be. One possible explanation I came up with is that I associate letters with the names of people I know personally, specifically the first letters of their names.

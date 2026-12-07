@@ -601,6 +601,17 @@ article hr {
     border-bottom: 2.5px solid black;
 }
 
+article a {
+    text-decoration: underline 1px solid rgba(0, 0, 0, 0.3) !important;
+    text-decoration-skip-ink: none;
+    text-underline-offset: .25em;
+}
+
+article a:hover {
+    text-decoration-thickness: 1.5px !important;
+    text-decoration-color: black !important;
+}
+
 
 body>a,
 #themes legend {

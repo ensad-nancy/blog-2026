@@ -68,7 +68,7 @@ article{
    top: 3%;
    left: 15%; 
    margin-left: 10vw;
-   padding: 2vh 3vw 0vh 1vw;
+   padding: 7vh 3vw 0vh 1vw;
    grid-column: 2/3;
    width: 60vw;
    text-align: justify;
@@ -87,8 +87,22 @@ body>a{
     z-index: 1;
 }
 
+header{
+    position: absolute;
+    left: 26vw;
+    top: 3vh;
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+}
+
 .title{
-display: none;
+    font-family: 'chubi';
+}
+
+.author{
+    position: relative;
+    right:-41vw; 
 }
 
 .date{

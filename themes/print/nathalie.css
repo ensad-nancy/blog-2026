@@ -1,105 +1,114 @@
+/* Schriften laden */
 @import url('https://use.typekit.net/unk2nkr.css');
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
+
+/* Seite: A4 mit gleichmäßigem Rand */
 @page {
-    size: 210mm 297mm;
-    margin: 15mm;
+    size: A4;
+    margin: 10mm;
+
+    /* Datum steht senkrecht im rechten Rand */
+    @right-top {
+        content: var(--article-date);
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 8pt;
+        writing-mode: vertical-rl;
+    }
+
+    /* Alle anderen Randfelder bleiben leer */
+    @top-left-corner,
+    @top-left,
+    @top-center,
+    @top-right,
+    @top-right-corner,
+    @bottom-left-corner,
+    @bottom-left,
+    @bottom-center,
+    @bottom-right,
+    @bottom-right-corner,
+    @left-top,
+    @left-middle,
+    @left-bottom,
+    @right-middle,
+    @right-bottom {
+        content: none;
+    }
 }
 
-@media print {
 
-    /* General */
+body {
+    margin: 0;
+    background: white;
+    color: black;
+}
 
-    body {
-        font-family: "Space Grotesk", sans-serif;
-        background: white;
-        color: black;
-        font-size: 15px;
-        margin: 0;
-        padding: 0;
-        height: auto;
-        min-height: 0;
-        overflow: visible;
-        text-align: right;
-    }
+/* Dinge, die nicht gedruckt werden */
+#themes,
+body > a,
+.author,
+header .date,
+header .tags {
+    display: none;
+}
 
-
-    /* Navigation */
-
-    #themes,
-    body > a {
-        display: none;
-    }
+/* Die Auswahlkreise (Radio-Buttons) auch verstecken */
+input[type="radio"] {
+    display: none;
+}
 
 
-    /* Article header */
-
-    header {
-        width: 100%;
-        max-width: none;
-        margin-bottom: 25px;
-        text-align: right;
-    }
-
-    header .title {
-        font-family: "pf-pixelscript", sans-serif;
-        font-size: 36px;
-        font-weight: 400;
-        color: #ff3aa5;
-        text-shadow: none;
-        margin: 0 0 15px;
-    }
-
-    header .date,
-    header .tags {
-        font-size: 12px;
-    }
+/* Titel */
+header .title {
+    font-family: "pf-pixelscript", sans-serif;
+    font-size: 40pt;
+    font-weight: 400;
+    line-height: 110%;
+    color: #ff3aa5;
+    text-shadow: none;
+    margin: 4% 2% 3% 2%;
+    text-align: right;
+}
 
 
-    /* Article */
+/* Artikeltext */
+article {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    text-align: left;
+    margin: 5% 2% 0 2%;
+}
 
-    article {
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        padding: 0;
-        text-align: right;
-    }
+h1 {
+    font-family: "pf-pixelscript", sans-serif;
+    font-size: 20pt;
+    font-weight: 400;
+    color: #ff3aa5;
+    text-align: right;
+    margin: 8px 2% 20px 0;
+    break-after: avoid;
+}
 
-    article h1,
-    article h2,
-    article h3 {
-        font-family: "pf-pixelscript", sans-serif;
-        font-size: 26px;
-        font-weight: 400;
-        color: #ff3aa5;
-        break-after: avoid;
-    }
-
-    article p {
-        font-family: "Space Grotesk", sans-serif;
-        font-size: 15px;
-        line-height: 1.5;
-        margin: 0 0 15px;
-    }
-
-
-    /* Images */
-
-    article img {
-        display: block;
-        width: auto;
-        height: auto;
-        max-width: 100%;
-        max-height: 130mm;
-        margin: 20px 0 20px auto;
-        break-inside: avoid;
-    }
+h2 {
+    font-family: "pf-pixelscript", sans-serif;
+    font-size: 16pt;
+    font-weight: 400;
+    color: #ff3aa5;
+    text-align: right;
+    margin: 5px 2% 8px 0;
+    break-after: avoid;
+}
 
 
-    /* Links */
-
-    article a {
-        color: #ff3aa5;
-    }
+/* Bilder: eigene Zeile, kein Text daneben */
+article img {
+    display: block;
+    float: none;
+    width: auto;
+    max-width: 100%;
+    max-height: 130mm;
+    height: auto;
+    margin: 20px auto;
+    break-inside: avoid;
 }
