@@ -2,7 +2,7 @@
 title: Novembre
 date: 2026-10-05
 tags: Dystopie, ordinateur
-preview: assets/images/queen.png
+preview: assets/images/carte.jpg
 ---
 
 ## Samedi soir - Novembre

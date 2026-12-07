@@ -97,6 +97,10 @@ h1{
     text-align: end;
 }
 
+h2{
+    text-align: end;
+}
+
 a{
     grid-row:4/4;
     position:absolute;

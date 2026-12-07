@@ -59,7 +59,12 @@
 @page{
     size: A4;
     padding: 0;
-    margin: 0 !important;
+    margin: 10mm 0mm 15mm 0mm;
+
+    @bottom-center{
+        content: var(--article-title);
+        font-family: "FT88G";
+    }
 }
 
  body{
@@ -80,48 +85,35 @@
     display: none;
  }
 
- #tags{}
-
  article{
     grid-area: main;
     margin: 0;
+    padding : 3ch 3ch 3ch 3ch;
+    top: 1cm;
  }
 
  header{
-    grid-area: header;
-    grid-template-areas: 
-    "date titre tags";
+    display: none;
  }
-
- 
-header .title {
-    grid-area: titre;
-    font-family: "FT88G";
-    font-size: 20pt;
-    color: rgb(0, 0, 0);
-}
-
-header .date {
-    grid-area: date;
-    font-family: "FT88I";
-    font-size: 10pt;
-    color: rgb(0, 0, 0);
-}
-
-header .tags {
-    grid-area: tags;
-    font-family: "FT88R";
-    font-size: 10pt;
-    color: rgb(0, 0, 0);
-}
-
 
 article h1{
     font-family: "FT88G";
     font-size: 40pt;
     text-align: center;
+    color: rgb(random(0,255) random(0,255) random(0,255));
+    background-color: linear-gradient(random(0,255) random(0,255) random(0,255));
+    padding: 0;
+    margin: 0;
 }
 
+article h2{
+    font-family: "FT88G";
+    font-size: 20pt;
+    text-align: left;
+    color: black;
+    border-top: 1ch solid black;
+
+}
 
  article p{
     font-size: 14pt;

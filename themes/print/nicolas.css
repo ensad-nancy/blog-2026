@@ -1,103 +1,94 @@
-
 @media print {
 
-  @page {
-  size: A4;
-  margin: 15mm;
-}
+  :root {
+    --margin-x: 1.3cm;
+    --margin-y: 0.9cm;
+    --width: 210mm;
+    --height: 297mm;
+    --band-height: 85px;  
+    --band-gap: 20pt;    
+    --band-lift: 70pt;  
+  }
 
-@font-face {
-  font-family: "Karrik";
-  src: url("../../../articles/nicolas/assets/fonts/Karrik-Regular.woff2") format("woff2");
-}
+  @page {
+    size: var(--width) var(--height);
+   
+    margin: var(--margin-y) 0 calc(var(--band-height) + var(--band-gap) + var(--band-lift)) 0;
+
+    @top-left {
+      content: counter(page) "/" counter(pages);
+      font-family: "Karrik", serif;
+      font-size: 11px;
+      font-feature-settings: "smcp", "c2sc" !important;
+      padding-left: calc(var(--margin-x) * 1.7);
+    }
+
+    @top-right {
+      content: var(--article-title);
+      font-family: "Karrik", serif;
+      font-size: 11px;
+      padding-right: var(--margin-x);
+    }
+
+    
+    @bottom-center {
+      content: "";
+      width: 100%;
+      background:
+        url("Screenshot 2026-12-07 at 02.11.06.png") left 0 bottom calc(var(--band-lift) + (var(--band-height) - 70px) / 2) / auto 80px repeat-x,
+        linear-gradient(#ffff80, #ffff80) left 0 bottom var(--band-lift) / 100% var(--band-height) no-repeat;
+    }
+  }
+
+  @font-face {
+    font-family: "Karrik";
+    src: url("../../../articles/nicolas/assets/fonts/Karrik-Regular.woff2") format("woff2");
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
 
   body {
-  display: block;
- height: 100vh;
-overflow: hidden;
-  font-family: "Karrik", serif;
-  font-size: 20pt;
-  margin: 0;
-  padding: 0; 
-  background-color: rgb(254, 252, 252);
-  text-align: left;
-  grid-template-areas:
-    "a b"
-    "c d";
-  grid-template-columns: repeat(1, 1fr);
-  column-gap: 0; 
-  grid-template-rows: 87px minmax(0, 1fr);
-  height: 100vh;
-  overflow: hidden;
-}
-h2, h3, h4, h5, h6 {
-  font-size: 20pt;
-}
-h1 {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background-color: rgb(255, 255, 255);
-  font-size: 32px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 87px;
-  margin: 0;
-  border-bottom: solid 1px rgb(11, 11, 11);
-  box-sizing: border-box;
-  width: 100%;
-}
-h1 + p {
-  border-bottom: solid 0px rgb(11, 11, 11);
-  height: 80px;
-  width: 100%;
-  box-sizing: border-box;
-  margin-top: 3%;
-}
-
-#themes div {
-display: none;
-}
-
-a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: solid 1px rgb(0, 0, 0);
-  border-top: none;
-  height: calc(100vh - 85px);
-  overflow: auto;
-  width: 100%;
-  box-sizing: border-box;
-  font-size: 0; 
-}
-
-body > a {
-  grid-area: a;
-}
-
-article {
-  grid-column: 2;
-  grid-row: 1 / 3;
-  height: calc(100vh - 85px);
-  overflow: auto;
-  text-align: left;
-  hyphens: none;  
-}
+    display: block;
+    height: auto;
+    overflow: visible;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Karrik", serif;
+    font-size: 20pt;
+    text-align: left;
+    background-color: rgb(255, 255, 255);
+  }
 
 
-img { display: none !important; }
+  body > *:not(article) {
+    display: none;
+  }
 
-body::after {
-  content: "";
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 85px;
-  background: #ffff80 url("endad-en-lutte.png") left center / 1480px 80px repeat-x;
-  pointer-events: none;
-   border-top: solid 1px rgb(11, 11, 11);
-}
+  article {
+    padding-left: calc(var(--margin-x) * 1.7 + 1.5cm);
+    padding-right: calc(var(--margin-x) + 1.5cm);
+    box-sizing: border-box;
+    height: auto;
+    overflow: visible;
+    text-align: left;
+    hyphens: none;
+  }
+
+  h1 {
+    text-align: center;
+    padding-bottom: 30pt;
+    border-bottom: solid 1px rgb(11, 11, 11);
+  }
+
+  h2, h3, h4, h5, h6 {
+    font-size: 20pt;
+  }
+
+  img {
+    display: none !important;
+  }
 }
