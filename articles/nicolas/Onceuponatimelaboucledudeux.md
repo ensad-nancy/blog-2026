@@ -23,7 +23,7 @@ Première mesure : tout devoir donné qui est rédigé à l’ordinateur devra �
 
 - Première mesure : chaque devoir devra être rédigé à la plume ou, pour les personnes utilisant un ordinateur, cela devra être rédigé en Zapfino (pas de justification supplémentaire, merci). 
 
-Seconde mesure qui n’en est pas vraiment une : est-ce que la boucle du « deux » est aussi parfaite que la spirale de Fibonacci ? (je pose la question.) 
+- Seconde mesure qui n’en est pas vraiment une : est-ce que la boucle du « deux » est aussi parfaite que la spirale de Fibonacci ? (je pose la question.) 
 
 Bien sûr, cela relève d’un constat personnel qui me tient très à cœur… 
 Je trouve que cette boucle est superbe…
