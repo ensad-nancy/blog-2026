@@ -1,44 +1,38 @@
+/* Schriften laden */
 @import url('https://use.typekit.net/unk2nkr.css');
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
+
+/* Seitenformat: A4 mit Rand (oben, rechts, unten, links) */
 @page {
-    size: 210mm 297mm;
-    margin: 15mm;
+    size: A4;
+    margin: 20mm 5mm 5mm 18mm;
 }
 
+
+/* Alles hier drunter gilt nur beim Drucken */
 @media print {
 
-    /* General */
-
+    /* Grundeinstellungen */
     body {
         font-family: "Space Grotesk", sans-serif;
-        background: white;
-        color: black;
         font-size: 15px;
+        color: black;
+        background: white;
+        text-align: right;
         margin: 0;
         padding: 0;
-        height: auto;
-        min-height: 0;
-        overflow: visible;
-        text-align: right;
     }
 
-
-    /* Navigation */
-
+    /* Dinge, die man nicht drucken will */
     #themes,
     body > a {
         display: none;
     }
 
-
-    /* Article header */
-
+    /* Kopf des Artikels (Titel, Datum, Tags) */
     header {
-        width: 100%;
-        max-width: none;
         margin-bottom: 25px;
-        text-align: right;
     }
 
     header .title {
@@ -55,17 +49,7 @@
         font-size: 12px;
     }
 
-
-    /* Article */
-
-    article {
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        padding: 0;
-        text-align: right;
-    }
-
+    /* Überschriften im Artikel */
     article h1,
     article h2,
     article h3 {
@@ -73,32 +57,26 @@
         font-size: 26px;
         font-weight: 400;
         color: #ff3aa5;
-        break-after: avoid;
+        break-after: avoid; /* keine Überschrift allein am Seitenende */
     }
 
+    /* Fließtext */
     article p {
-        font-family: "Space Grotesk", sans-serif;
         font-size: 15px;
         line-height: 1.5;
         margin: 0 0 15px;
     }
 
-
-    /* Images */
-
+    /* Bilder */
     article img {
         display: block;
-        width: auto;
-        height: auto;
         max-width: 100%;
         max-height: 130mm;
-        margin: 20px 0 20px auto;
-        break-inside: avoid;
+        margin: 20px 0 20px auto; /* auto links = Bild sitzt rechts */
+        break-inside: avoid;      /* Bild nicht zwischen zwei Seiten zerschneiden */
     }
 
-
     /* Links */
-
     article a {
         color: #ff3aa5;
     }
