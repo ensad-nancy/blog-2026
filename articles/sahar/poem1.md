@@ -5,10 +5,6 @@ tags: Poem
 
 ---
 
-# Titre de mon article
-
-## Premier sous-tire
-
 A fortress experienced neglect
 A heritage in a risk of collapse
 in the modern period, beginning in the house
@@ -42,12 +38,6 @@ A heritage under control
 
 
 
-
-## Second sous-tire
-
-Integer sodales sed arcu sed aliquam. Suspendisse rutrum tempus justo vel euismod. Etiam lacinia nibh mauris, a semper justo sodales maximus. Sed quis finibus mauris. Nunc mollis sit amet orci in placerat. Vestibulum ultricies risus nec lectus euismod, eget vestibulum nibh pulvinar. Donec imperdiet accumsan eleifend.
-
-Extrait de *Manifeste Cyborg* de Donna Haraway
 
 
 
