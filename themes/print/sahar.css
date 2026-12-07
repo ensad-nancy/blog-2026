@@ -1,16 +1,18 @@
 @page {
     size: A4 portrait;
-    margin: 15mm 5mm 10mm 5mm;
+ /*    margin: 15mm 5mm 10mm 5mm; */
 
     background-image: url("../../articles/sahar/assets/images/Artboard 1.png");
     background-size: 210mm 297mm;
-background-position: -5mm -15mm;
+/* background-position: -5mm -15mm; */
+margin: 15mm 5mm 10mm 95mm;
+background-position: -95mm -15mm;
     background-repeat: no-repeat;
 
     font-family: 'Times New Roman', Times, serif;
     color: white;
 
-    @top-left {
+  /*   @top-left {
         content: var(--article-date) " | " var(--article-theme);
         text-align: left;
         vertical-align: middle;
@@ -27,12 +29,33 @@ background-position: -5mm -15mm;
         font-weight: bold;
         color: white;
     }
+ */@top-left-corner {
+    content: var(--article-date) " | " var(--article-theme);
+    text-align: left;
+    vertical-align: middle;
+    padding-left: 5mm;
+    font-size: 15pt;
+    font-weight: bold;
+    color: white;
+}
 
+@top-left {
+    content: var(--article-author);
+    text-align: left;
+    vertical-align: middle;
+    font-size: 15pt;
+    font-weight: bold;
+    color: white;
+}
+
+@top-center {
+    content: none;
+}
     @top-right {
         content: var(--article-title);
         text-align: right;
         vertical-align: middle;
-        font-size: 16pt;
+        font-size: 15pt;
         font-weight: bold;
         color: white;
     }
@@ -174,4 +197,27 @@ a {
 
 article img {
     display: none;
+}
+
+@page :first {
+    margin: 15mm 5mm 10mm 5mm;
+    background-position: -5mm -15mm;
+
+    @top-left-corner {
+        content: none;
+    }
+
+    @top-left {
+        content: var(--article-date) " | " var(--article-theme);
+        text-align: left;
+    }
+
+    @top-center {
+        content: var(--article-author);
+        text-align: center;
+        vertical-align: middle;
+        font-size: 15pt;
+        font-weight: bold;
+        color: white;
+    }
 }
