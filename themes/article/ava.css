@@ -13,7 +13,9 @@ article {
     flex-direction: column;
     justify-content: center;
 }
-
+html {
+    filter: grayscale(100%);
+}
 article:hover {
     animation: tremble 0.15s infinite;
 }
@@ -26,6 +28,10 @@ p {
 h1,
 img,
 #themes {
+    display: none;
+}
+
+.author {
     display: none;
 }
 
