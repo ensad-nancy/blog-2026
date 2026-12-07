@@ -1,115 +1,177 @@
+@page {
+    size: A4 portrait;
+    margin: 15mm 5mm 10mm 5mm;
 
-@page{
-    margin: 0cm;}
+    background-image: url("../../articles/sahar/assets/images/Artboard 1.png");
+    background-size: 210mm 297mm;
+background-position: -5mm -15mm;
+    background-repeat: no-repeat;
+
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+
+    @top-left {
+        content: var(--article-date) " | " var(--article-theme);
+        text-align: left;
+        vertical-align: middle;
+        font-size: 16pt;
+        font-weight: bold;
+        color: white;
+    }
+
+    @top-center {
+        content: var(--article-author);
+        text-align: center;
+        vertical-align: middle;
+        font-size: 16pt;
+        font-weight: bold;
+        color: white;
+    }
+
+    @top-right {
+        content: var(--article-title);
+        text-align: right;
+        vertical-align: middle;
+        font-size: 16pt;
+        font-weight: bold;
+        color: white;
+    }
+
+    @bottom-right {
+        content: counter(page) "/" counter(pages);
+        text-align: right;
+        vertical-align: middle;
+        font-size: 10pt;
+        font-weight: bold;
+        color: white;
+    }
+}
+
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: auto !important;
+    min-width: 0 !important;
+    height: auto !important;
+
+    overflow: visible !important;
+    background: transparent !important;
+
+    color: white;
+
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+}
+
 
 article {
-       position: static;
-       margin-left: 200px;
-       margin-right: 20px;
-       margin-bottom: 80px;
-       margin-top: 20px;
-       text-align: right;
-      direction: rtl;
-       display: block;
-      margin-left: 0;
-      margin-right: 5mm;
-      height: auto;
-      overflow: visible;
-      
-     }
-     article p {
+    position: static !important;
+    display: block !important;
+
+    width: auto !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+
+    margin: 0 !important;
+    padding: 0 3mm 0 0;
+
+    text-align: right;
+    direction: ltr;
+
+    height: auto !important;
+    overflow: visible !important;
+    overflow-wrap: break-word;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14pt;
+    color: white;
+}
+
+
+article h1,
+article h2,
+article h3 {
+    margin-top: 0;
+    margin-bottom: 4mm;
+    color: white;
+}
+
+
+article p {
     margin: 0;
+
     line-height: 1.1;
-    font-size: 10pt;
     letter-spacing: -0.2px;
     word-spacing: -0.5px;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14pt;
+    color: white;
 }
+
+
 article::before {
     content: "";
     float: left;
-    width: 85mm;
-    height: 282mm;
+
+    width: 95mm;
+    height: 257mm;
 
     shape-outside: polygon(
         0mm 0mm,
-        4mm 0mm,
-        5mm 5mm,
-        8mm 15mm,
-        11mm 25mm,
-        14mm 35mm,
-        19mm 45mm,
-        23mm 55mm,
-        29mm 65mm,
-        35mm 75mm,
-        42mm 85mm,
-        50mm 95mm,
-        58mm 105mm,
-        66mm 115mm,
-        72mm 125mm,
-        76mm 135mm,
-        80mm 145mm,
-        82mm 155mm,
+        10mm 0mm,
+        11mm 5mm,
+        14mm 15mm,
+        19mm 25mm,
+        23mm 35mm,
+        29mm 45mm,
+        35mm 55mm,
+        42mm 65mm,
+        50mm 75mm,
+        58mm 85mm,
+        66mm 95mm,
+        72mm 105mm,
+        76mm 115mm,
+        80mm 125mm,
+        82mm 135mm,
+        83mm 145mm,
+        83mm 155mm,
         83mm 165mm,
-        83mm 175mm,
-        83mm 185mm,
-        81mm 195mm,
-        78mm 205mm,
-        72mm 215mm,
-        64mm 225mm,
-        48mm 235mm,
-        6mm 241mm,
-        6mm 265mm,
-        12mm 282mm,
-        0mm 282mm
+        81mm 175mm,
+       78mm 185mm,
+75mm 195mm,
+70mm 205mm,
+62mm 215mm,
+50mm 225mm,
+35mm 230mm,
+15mm 235mm,
+6mm 240mm,
+6mm 245mm,
+12mm 257mm,
+0mm 257mm
     );
 
-    shape-margin: 4mm;
+    shape-margin: 8mm;
 }
 
-a{display: none;}
+
+header {
+    display: none !important;
+}
 
 
-#themes{
+a {
     display: none;
 }
 
 
-body::before {
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 210mm;
-    height: 297mm;
-    background-image: url("../../articles/sahar/assets/images/arbree\ noirrr.jpg");
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-    z-index: -1;
+#themes {
+    display: none;
 }
-/* article h1 { display: none;
-} */
-header .title,
-header .date,
-header .tags {
-    position: static;
-    transform: none;
-    margin: 0;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    font-weight: bold;
-    white-space: nowrap;
-}
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 10mm 5mm;
-    gap: 3mm;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    font-weight: bold;
-    white-space: nowrap;
-}
+
+
 article img {
     display: none;
 }
