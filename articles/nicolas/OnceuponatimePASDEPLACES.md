@@ -1,7 +1,7 @@
 ---
 title: PAS DE PLACES ⭐️
 date: 2026-10-17
----
+
 
 # Ultracrépidarianisme
 Je ne donne pas mon vrai nom ici, J’préfère rester anonyme sur internet, on ne sait jamais..
