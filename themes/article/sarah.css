@@ -34,15 +34,16 @@ body > a{
 }
 
 #themes div {
-    font-size: 30px;
+    font-size: 23px;
     font-family: "tiny120";
-    width: 135px;
+    width: 160px;
     height: 40px;
     border-radius: 70px;
     background-color: #001F59;
     color: #ffffff;
     padding-left: 10px;
-    padding-bottom: 5px;
+    padding-top: 7px;
+    padding-bottom: 2px;
     margin-left: 5%;
     margin-top: 5%;
     margin-right: 5%;
@@ -64,6 +65,12 @@ header{
 p.title{
     font-family: "tiny140";
     font-size: 25px;
+    margin-bottom: -10px;
+}
+
+p.author{
+    font-family: "tiny120";
+    font-size: 20px;
     margin-bottom: -10px;
 }
 
@@ -136,12 +143,6 @@ img{
 }
 
 @font-face{
-    font-family: "tiny100";
-    font-weight: regular;
-    src: url(../../articles/sarah/assets/font/TINY5x3-100.otf) format("opentype");
-}
-
-@font-face{
     font-family: "tiny120";
     font-weight: regular;
     src: url(../../articles/sarah/assets/font/TINY5x3-120.otf) format("opentype");
@@ -151,18 +152,6 @@ img{
     font-family: "tiny140";
     font-weight: regular;
     src: url(../../articles/sarah/assets/font/TINY5x3-140.otf) format("opentype");
-}
-
-@font-face{
-    font-family: "tiny160";
-    font-weight: regular;
-    src: url(../../articles/sarah/assets/font/TINY5x3-160.otf) format("opentype");
-}
-
-@font-face{
-    font-family: "tiny180";
-    font-weight: regular;
-    src: url(../../articles/sarah/assets/font/TINY5x3-180.otf) format("opentype");
 }
 
 @font-face{
