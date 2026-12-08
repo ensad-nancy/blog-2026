@@ -20,7 +20,7 @@
 }
 
 @page{
-    margin:7mm;
+    margin:10mm;
     size:A4;
     @bottom-left-corner{
         content: counter(page); 
@@ -33,11 +33,13 @@
         content: var(--article-author);
         color:  rgb(234, 205, 171);
         margin-left:0;
+        margin-bottom:0;
     }
     @bottom-center{
         content: var(--article-title);
         color:  rgb(234, 205, 171);
         margin-left:0;
+        margin-top:0;
     }
 }
 
