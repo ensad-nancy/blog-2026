@@ -1,24 +1,32 @@
-#themes,
-h1,
-img,
-body > a {
-    display: none;
+@page {
+    size: A4;
+    margin: 20mm 20mm 30mm 20mm;
+
+    @bottom-right {
+        content: var(--article-tags, "") "\A" var(--article-author, "") "\A" var(--article-date, "");
+        white-space: pre;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 9pt;
+        line-height: 1.3;
+        color: black;
+        text-align: right;
+        vertical-align: top;
+    }
 }
 
-article {
-    position: relative;
-    width: 600px;
-    max-width: 90%;
-    min-height: 100vh;
-    margin: 0 auto;
-    padding: 20px 0;
-    box-sizing: border-box;
-    text-align: center;
+html {
     filter: grayscale(100%);
+}
 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+body > a,
+h1,
+img,
+#themes,
+header::after,
+p.author,
+p.date,
+p.tags {
+    display: none;  
 }
 
 p {
@@ -26,35 +34,121 @@ p {
     color: black;
 }
 
+article {
+    text-align: center;
+}
+
 p.title,
 h2 {
-    position: fixed;
-    top: 70px;
-    left: 0;
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 40px;
-    line-height: 10vh;
+    font-size: 50px;
+    line-height: 1.1;
     text-align: left;
     text-transform: uppercase;
 }
 
-h2 {
-    width: 100vw;
-    white-space: nowrap;
+p.title {
+    padding-top: 1Omm;
 }
 
-p.date { position: running(date); }
-p.tags { position: running(tags); }
+h2 {
+    break-after: avoid;  
+}
 
-@page {
-   
-    margin: 50mm;
+/* ---------- Titre : copies répétées vers le bas ---------- */
+p.title,
+h2 {
+    text-shadow:
+        0 25mm #000,
+        0 50mm #000,
+        0 75mm #000,
+        0 100mm #000,
+        0 125mm #000,
+        0 150mm #000,
+        0 175mm #000,
+        0 200mm #000,
+        0 225mm #000,
+        0 250mm #000;
+}
 
-    @bottom-left {
-        content: element(tags);
-    }
-    @bottom-right {
-        content: element(date);
-    }
+/* ---------- Paragraphes : copies dispersées ---------- */
+/* ---------- Paragraphes : copies vers le haut et vers le bas ---------- */
+article p {
+    text-shadow:
+        -27mm 51mm 0 #000,
+        -3mm -35mm 0 #000,
+        -33mm 134mm 0 #000,
+        -55mm 84mm 0 #000,
+        -65mm -15mm 0 #000,
+        -63mm 40mm 0 #000,
+        27mm 120mm 0 #000,
+        -14mm 139mm 0 #000,
+        -73mm 30mm 0 #000,
+        34mm 103mm 0 #000,
+        -57mm -29mm 0 #000,
+        22mm 41mm 0 #000,
+        76mm 155mm 0 #000,
+        51mm 33mm 0 #000,
+        -79mm 8mm 0 #000,
+        37mm 11mm 0 #000,
+        35mm -24mm 0 #000,
+        24mm 74mm 0 #000,
+        -26mm 146mm 0 #000,
+        35mm -51mm 0 #000,
+        69mm 164mm 0 #000,
+        63mm 98mm 0 #000,
+        -32mm 108mm 0 #000,
+        -48mm 179mm 0 #000,
+        32mm -1mm 0 #000,
+        15mm 179mm 0 #000,
+        80mm 185mm 0 #000,
+        24mm 26mm 0 #000,
+        79mm -26mm 0 #000,
+        -5mm 156mm 0 #000,
+        44mm 97mm 0 #000,
+        -62mm 65mm 0 #000,
+        -58mm 77mm 0 #000,
+        -56mm -41mm 0 #000,
+        61mm 197mm 0 #000,
+        21mm 68mm 0 #000,
+        0mm 21mm 0 #000,
+        -5mm 14mm 0 #000,
+        55mm -25mm 0 #000,
+        50mm -56mm 0 #000,
+        -33mm -40mm 0 #000,
+        38mm 1mm 0 #000,
+        -6mm 46mm 0 #000,
+        64mm 30mm 0 #000,
+        -1mm 186mm 0 #000,
+        -75mm 131mm 0 #000,
+        39mm -52mm 0 #000,
+        -51mm 112mm 0 #000,
+        -80mm 121mm 0 #000,
+        74mm 206mm 0 #000,
+        52mm -1mm 0 #000,
+        -57mm 164mm 0 #000,
+        18mm 185mm 0 #000,
+        -46mm 87mm 0 #000,
+        -70mm 141mm 0 #000,
+        -65mm 91mm 0 #000,
+        -11mm 67mm 0 #000,
+        76mm 197mm 0 #000,
+        73mm -15mm 0 #000,
+        -70mm -31mm 0 #000,
+        19mm 212mm 0 #000,
+        27mm 112mm 0 #000,
+        -62mm 151mm 0 #000,
+        -59mm 22mm 0 #000,
+        5mm 73mm 0 #000,
+        -77mm 166mm 0 #000,
+        74mm 129mm 0 #000,
+        -32mm 196mm 0 #000,
+        71mm 121mm 0 #000,
+        -80mm 54mm 0 #000,
+        40mm 57mm 0 #000,
+        67mm 174mm 0 #000,
+        41mm -46mm 0 #000,
+        27mm 205mm 0 #000,
+        -32mm -12mm 0 #000;
 }
