@@ -1,4 +1,105 @@
-body{
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 48pt;
+@page {
+  size: A4;  
+}
+
+html, body {
+  margin: 0;
+  background: white;
+}
+
+body {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+header { 
+  font-size: 40pt;
+  margin-block: 0;
+  text-align: left;
+}
+/*
+Source - https://stackoverflow.com/a/39088738
+Posted by vals
+Retrieved 2026-12-14, License - CC BY-SA 3.0
+*/
+header p {
+  font-style: italic;
+  margin: 0;
+  position: relative;
+  isolation: isolate;
+  color: black;
+  line-height: 40pt;
+  text-shadow: 1px 1px black, 2px 2px black, 3px 3px white, 4px 4px white, 5px 5px black, 
+  6px 6px black, 7px 7px white, 8px 8px white, 9px 9px black, 10px 10px black, 11px 11px white, 
+  12px 12px white, 13px 13px black, 14px 14px black, 15px 15px white, 16px 16px white, 17px 17px black,
+  18px 18px black, 19px 19px white, 20px 20px white, 21px 21px black, 22px 22px black ;
+  background-image:repeating-linear-gradient(white 0 50%, black 50% 100%);  
+  background-size: 100% 40pt;
+  background-clip: text, border-box;
+  -webkit-background-clip: text, border-box;
+}
+
+header p::before{
+  position: absolute;
+  content: "";
+  inset: 0;
+  background-image:repeating-linear-gradient(black 0 50%, white 50% 100%);
+  background-size:100% 40pt;
+  filter: blur(4px);
+  z-index: -1;
+}
+
+header p:after, header p:before {
+  z-index: -1;
+  color: black;
+  position: absolute;
+}
+
+header p:after {
+  left: 10px;
+  top: 10px;
+}
+
+header p:before {
+  left: 20px;
+  top: 20px;
+}
+
+article {
+  isolation: isolate;
+}
+
+article h1,h2{
+  font-size: 30pt;
+  background-image: repeating-linear-gradient(90°, black 0 50%, white 50% 100%);
+  text-align: right;
+  
+}
+article p {   
+  position: relative;                 
+  margin: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40pt;
+  line-height: 40pt;
+  text-align: justify;
+  hyphens: auto;                 
+  color: transparent;
+  background-image:repeating-linear-gradient(white 0 50%, black 50% 100%);  
+  background-size: 100% 40pt;
+  background-clip: text, border-box;
+  -webkit-background-clip: text, border-box;
+}
+
+article p::before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background-image:repeating-linear-gradient(black 0 50%, white 50% 100%);
+  background-size:100% 40pt;
+  filter: blur(4px);
+  z-index: -1;
+}
+
+#themes, a { 
+    display: none; 
 }
