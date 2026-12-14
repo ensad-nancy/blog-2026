@@ -2,7 +2,9 @@
     size: A4 portrait;
  /*    margin: 15mm 5mm 10mm 5mm; */
 
-    background-image: url("../../articles/sahar/assets/images/Artboard 1.png");
+   background-image: url("../../articles/sahar/assets/images/treetrans.png");
+   /* background-image: none; */
+background-color: transparent;
     background-size: 210mm 297mm;
 /* background-position: -5mm -15mm; */
 margin: 15mm 5mm 10mm 95mm;
@@ -10,7 +12,7 @@ background-position: -95mm -15mm;
     background-repeat: no-repeat;
 
     font-family: 'Times New Roman', Times, serif;
-    color: white;
+    color: rgb(58, 12, 12);
 
   /*   @top-left {
         content: var(--article-date) " | " var(--article-theme);
@@ -36,7 +38,7 @@ background-position: -95mm -15mm;
     padding-left: 5mm;
     font-size: 15pt;
     font-weight: bold;
-    color: white;
+    color: rgb(58, 12, 12);
 }
 
 @top-left {
@@ -45,7 +47,7 @@ background-position: -95mm -15mm;
     vertical-align: middle;
     font-size: 15pt;
     font-weight: bold;
-    color: white;
+    color: rgb(58, 12, 12);
 }
 
 @top-center {
@@ -57,7 +59,7 @@ background-position: -95mm -15mm;
         vertical-align: middle;
         font-size: 15pt;
         font-weight: bold;
-        color: white;
+        color:  rgb(58, 12, 12);
     }
 
     @bottom-right {
@@ -66,7 +68,7 @@ background-position: -95mm -15mm;
         vertical-align: middle;
         font-size: 10pt;
         font-weight: bold;
-        color: white;
+        color: rgb(58, 12, 12);
     }
 }
 
@@ -82,7 +84,7 @@ html, body {
     overflow: visible !important;
     background: transparent !important;
 
-    color: white;
+    color:   rgb(58, 12, 12);
 
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
@@ -109,7 +111,7 @@ article {
 
     font-family: 'Times New Roman', Times, serif;
     font-size: 14pt;
-    color: white;
+    color:   rgb(58, 12, 12);
 }
 
 
@@ -118,7 +120,7 @@ article h2,
 article h3 {
     margin-top: 0;
     margin-bottom: 4mm;
-    color: white;
+    color: rgb(58, 12, 12);
 }
 
 
@@ -131,7 +133,7 @@ article p {
 
     font-family: 'Times New Roman', Times, serif;
     font-size: 14pt;
-    color: white;
+    color:   rgb(58, 12, 12);
 }
 
 
@@ -218,6 +220,6 @@ article img {
         vertical-align: middle;
         font-size: 15pt;
         font-weight: bold;
-        color: white;
+        color:   rgb(58, 12, 12);
     }
 }

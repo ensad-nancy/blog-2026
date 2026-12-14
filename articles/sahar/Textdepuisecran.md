@@ -5,9 +5,6 @@ tags: text
 
 ---
 
-# Titre de mon article
-
-## Premier sous-tire
 
 Le contact de deux choses opposées.
 La chaleur du bout de ses doigts, toute douce, toute délicate et fine, avec les sillons de ses empreintes qui ne restent que quelques secondes sur moi. Moi, noir, froid, rigide, dur, cassant, capable de blesser ces doigts si fins. Mais je n’ai même pas une rayure.
@@ -25,14 +22,6 @@ Elle a envie de me laisser à côté. Elle essaie fort de contrôler chaque frô
 Elle se relève. Elle essaie de rester debout. Puis un mouvement. Elle s’assoit sur la chaise. Elle me pose à côté.
 Là, on est trois choses noires.Moi, son thé et le ciel noir.
 
-
-
-
-## Second sous-tire
-
-Integer sodales sed arcu sed aliquam. Suspendisse rutrum tempus justo vel euismod. Etiam lacinia nibh mauris, a semper justo sodales maximus. Sed quis finibus mauris. Nunc mollis sit amet orci in placerat. Vestibulum ultricies risus nec lectus euismod, eget vestibulum nibh pulvinar. Donec imperdiet accumsan eleifend.
-
-Extrait de *Manifeste Cyborg* de Donna Haraway
 
 
 
