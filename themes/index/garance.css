@@ -96,8 +96,6 @@
     }
 }
 
-
-
 body {
     scroll-snap-type: x mandatory;
     display: grid;
@@ -121,7 +119,7 @@ main{
     grid-template-columns: repeat(3, 1fr);
     grid-gap: 2vh;
     top: 100px;
-    margin-right: 30%;
+    margin-right: 3vh;
 }
 
 main a{
