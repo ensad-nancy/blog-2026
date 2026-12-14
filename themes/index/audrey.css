@@ -37,7 +37,7 @@ h1{
     font-family:"bbbsprat";
     font-size: 55pt;
     color: aquamarine;
-    -webkit-text-stroke: 2px black;
+    -webkit-text-stroke: 1.75px black;
     display: flex;
     position: absolute;
     margin-right: 30%;
@@ -62,8 +62,8 @@ img{
 #themes{
     margin-top: 15px;
     position:fixed;
-    right: 7%;
-    top: 0;
+    right: 4%;
+    top: 2%;
     height: 100%;
     font-family:"azeret";
     color: white;
@@ -74,6 +74,7 @@ img{
     flex-direction: column;
     align-items: center;
     gap: 3px;
+    margin-left: 8%;
 }
 
 #themes label {
@@ -87,7 +88,7 @@ img{
 #themes label:hover{
     background-color: aquamarine;
     /* font-size: 25pt; */
-    transform: scale(1.2);
+    transform: scale(1.5);
 }
 
 input[type="radio"] {
@@ -111,6 +112,7 @@ input[type="radio"] {
     overflow-y: hidden;
     justify-content: space-between;
     width: 75%;
+    
 }
 
 h2{

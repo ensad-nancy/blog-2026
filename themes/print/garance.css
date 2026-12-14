@@ -1,0 +1,120 @@
+ @font-face {
+    font-family: "FT88B";
+    src: url("../../articles/garance/assets/fonts/FT88-Bold.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88I";
+    src: url("../../articles/garance/assets/fonts/FT88-Italic.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88G";
+    src: url("../../articles/garance/assets/fonts/FT88-Gothique.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88R";
+    src: url("../../articles/garance/assets/fonts/FT88-Regular.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88S";
+    src: url("../../articles/garance/assets/fonts/FT88-School.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FT88E";
+    src: url("../../articles/garance/assets/fonts/FT88-Serif.otf"), format(otf);
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "FLECHE";
+    src: url("../../articles/garance/assets/fonts/pixel.ttf"), format(otf);
+    font-weight: 100;
+}
+
+:root {
+  --random-color: #${Math.floor(Math.random()*16777215).toString(16)};
+}
+
+@-webkit-keyframes couleur {
+    0% {
+        -webkit-filter: hue-rotate(0deg);
+    }
+
+    100% {
+        -webkit-filter: hue-rotate(360deg);
+    }
+}
+
+/* @import "../../themes/article/garance.css"; */
+
+@page{
+    size: A4;
+    padding: 0;
+    margin: 10mm 0mm 15mm 0mm;
+
+    @bottom-center{
+        content: var(--article-title);
+        font-family: "FT88G";
+    }
+}
+
+ body{
+    font-family: "FT88R";
+    display: grid;
+    grid-template-areas: 
+    "main"
+    "header";
+    background: var(--random-color);
+    margin: 0;
+ }
+
+ #themes{
+    display: none;
+ }
+ 
+ a{
+    display: none;
+ }
+
+ article{
+    grid-area: main;
+    margin: 0;
+    padding : 3ch 3ch 3ch 3ch;
+    top: 1cm;
+ }
+
+ header{
+    display: none;
+ }
+
+article h1{
+    font-family: "FT88G";
+    font-size: 40pt;
+    text-align: center;
+    color: rgb(random(0,255) random(0,255) random(0,255));
+    background-color: linear-gradient(random(0,255) random(0,255) random(0,255));
+    padding: 0;
+    margin: 0;
+}
+
+article h2{
+    font-family: "FT88G";
+    font-size: 20pt;
+    text-align: left;
+    color: black;
+    border-top: 1ch solid black;
+
+}
+
+ article p{
+    font-size: 14pt;
+ } 

@@ -4,7 +4,7 @@ date: 2026-09-28
 tags: wiki 
 ---
 
-# A lot to live for
+
 
 we have been given  
 a lot to live for  

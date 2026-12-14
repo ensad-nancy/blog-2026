@@ -7,12 +7,13 @@
     justify-content: flex-start;
     flex-direction: row; 
 
-    gap: 15px;
+    gap: 10px;
     overflow-x: auto;
     overflow-y: hidden;
     scrollbar-width: none;
     max-width: 100%;
     scrollbar-width: none;
+    height: 140px;
 }
 #themes input[type="radio"] {
   appearance: none;
@@ -53,8 +54,8 @@ h2 { position: absolute;
 
 main {
     position: fixed;
-    bottom: 20px;
-    left: 20px;
+    bottom: -20px;
+    /* left: 20px; */
 
     display: flex;
     flex-direction: row;
@@ -85,11 +86,11 @@ main > * {
    /*  transform: scaleY(-1); */
 }
 
-main a{
+main a {
     background-color: lch(32.21% 20.84 59.56);
     color: white;
     text-decoration: none;
-}
+    position: relative;center}
 
 main img {
     max-width: 100%;
@@ -116,15 +117,16 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-color: rgb(109, 141, 40);
+    font-size: 12pt;
 }
 
 
-:root { --sq: 100px; }
+:root { --sq: 120px; }
 
 #auteurices {
   position: fixed;
   top: 50%;
-  /* transform: translateY(-50%); */
+  transform: translateY(-50%);
   width: var(--sq);
   height: var(--sq);
   box-sizing: border-box;
@@ -226,4 +228,32 @@ body p {
 }
 #auteurices select::picker(select)::-webkit-scrollbar {
     display: none;
+}
+
+#themes legend {
+    position: relative;
+    flex: 0 0 100px;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgb(101, 72, 50);
+    color: white;
+    font-size: 0;
+}
+#themes legend::after {
+    content: "Themes";
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 16px;
 }

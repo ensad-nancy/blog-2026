@@ -1,0 +1,113 @@
+@font-face {
+    font-family: "Freud";
+    src: url("../../articles/natasha/assets/fonts/freud.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "UglyQua";
+    src: url("../../articles/natasha/assets/fonts/UglyQua.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Aquifer";
+    src: url("../../articles/natasha/assets/fonts/Aquifer.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@page{
+    margin:10mm;
+    size:A4;
+    @bottom-left-corner{
+        content: counter(page); 
+        font-family:"Freud";
+        font-size:15pt ;
+        color: rgb(67, 58, 74);
+        margin-top:0;
+    }
+    @top-right{
+        content: var(--article-author);
+        color:  rgb(234, 205, 171);
+        margin-left:0;
+        margin-bottom:0;
+    }
+    @bottom-center{
+        content: var(--article-title);
+        color:  rgb(234, 205, 171);
+        margin-left:0;
+        margin-top:0;
+    }
+}
+
+body{font-family:"Aquifer";
+    margin: 20%;
+    color: rgb(67, 58, 74);
+    background-image: image-set("../../articles/natasha/assets/images/20261122_2226024.png");
+    background-size: 125%;
+    background-position: center;
+}
+
+a{
+    color: rgb(67, 58, 74);
+    font-family: "Freud";
+    font-size: 150px;
+    position: absolute;
+    right:5%;
+    top:2%;
+    transform: rotate(20deg);
+}
+
+#themes{
+    display: none;
+}
+
+article{
+    font-family: "UglyQua";
+    font-size:12pt;
+    position: absolute;
+    top:300px;
+    right:30px;
+    margin-left: 30px;
+    text-align: start;
+    background: linear-gradient(rgb(67, 58, 74), rgb(148, 121, 121));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h1{
+    text-align:center;
+    font-family: "Freud";
+}
+
+h2{
+    text-align:end;
+    font-family: "Freud";
+}
+
+img{
+    max-height:200px;
+    opacity:0.5;
+    transform: rotate(180deg);
+    position:relative;
+    left:35%;
+}
+
+header{
+    transform: rotate(-40deg);
+    position: absolute;
+    top: 150px;
+    color: rgb(234, 205, 171);
+}
+
+.title{
+    display:none;
+}
+
+.author{
+    display:none;
+}

@@ -73,10 +73,9 @@ body > a:hover {
     grid-column: 2;
     grid-row: 1 / span 3;
 
-    position: relative;
+    position:relative;
     top: 64px;
     transform: translateX(-190px);
-
     width: 270px;
     height: 876px;
     
@@ -112,10 +111,11 @@ body > a:hover {
 #themes > div {
     width: 100%;
     margin: 0;
-    padding-left:85px;
+    padding-left: 0;
 
     display: flex;
-    align-items: flex-start;
+    justify-content: center;
+    align-items: center;
     gap: 6px;
 
     font-size: 24.3px;
@@ -129,15 +129,15 @@ body > a:hover {
 
 
 #themes label {
-    display: inline-block;
+    display: block;
     position: relative;
     padding: 5px 12px;
     border-radius: 50%;
+    text-align: center;
     cursor: pointer;
     overflow-wrap: anywhere;
     transition: background 0.3s ease, box-shadow 0.3s ease;
-}
-
+}   
 
 #themes label:hover {
     background: radial-gradient(
@@ -239,25 +239,25 @@ body > article h1 {
     color: #d967a7;
     font-size: 23px;
     line-height: 1.5;
-
-    border-bottom: 2px dashed #808080;
 }
 
 
 body > article h2 {
-    margin-top: 24px;
-    padding-left: 12px;
+      margin-top: 24px;
+    margin-bottom: 16px;
+    padding: 0 0 10px 12px;
 
     color: #5799c6;
     font-size: 18px;
 
     border-left: 4px solid #8dcfff;
+   
 }
 
 
 body > article p {
     margin: 0 0 20px;
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.9;
 }
 
@@ -433,7 +433,7 @@ body > header .tag {
     background: #999999;
     border-radius: 999px;
 
-    z-index: 10;
+    z-index: 10;    
     pointer-events: none;
 }
 
@@ -451,3 +451,21 @@ body > header .tag {
 }
 
 
+body p.author {
+    font-family: 'DungGeunMo', monospace;
+    font-size: 18px ;
+    color: #cb6cb893 ;
+    font-weight: bold;
+    margin: 10px 0 20px;
+    text-align: left;
+    
+}
+body > article img {
+    display: block;
+    max-width: 100%;
+    max-height: 500px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 20px 0;
+}

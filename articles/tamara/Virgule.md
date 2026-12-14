@@ -8,7 +8,7 @@ preview: assets/images/virgule.png
 
 Virgule est là. Toujours présente, toujours discrète. Virgule est avec moi, m’accompagne dans les phrases alambiquées de mes pensées sans fin. 
 Virgule, souvent, ne se sent pas appréciée et régulièrement, n’est pas à sa place. Mais virgule, je te vois, je t’entends et t’écoutes.
-Virgule, je te comprends. Tu es un souffle léger, un air de fraicheur, trop facilement occulté par l’autoritarisme du point. Votre relation, je le sais, est complexe, se situe dans le flou de la limite entre amour et haine. Il prend trop de place, mais votre combat est le même. 
+Virgule, je te comprends. Tu es un souffle léger, un air de fraicheur, trop facilement occultée par l’autoritarisme du point. Votre relation, je le sais, est complexe, se situe dans le flou de la limite entre amour et haine. Il prend trop de place, mais votre combat est le même. 
 <br>Respirer. 
 <br>Attendre, un peu,
 <br>Pour mieux repartir,
@@ -16,8 +16,8 @@ Virgule, je te comprends. Tu es un souffle léger, un air de fraicheur, trop fac
 
 Virgule est une danseuse, aérienne et libre. Elle sait ou se mettre pour faire chanter la phrase, pour faire valser les mots, pour faire s’envoler les esprits. 
 Virgule est là. Toujours présente, toujours discrète. 
-Virgule, ta lutte est juste. Tu te bats sans relâche pour faire exister les mots, pour créer et recréer du sens. Tu danses en arrière de la scène pour mettre en valeur des mots, des idées, des énumérations. 
-Tu danses en arrière de la scène, alors, certains oublient ta présence, te prennent pour acquis. Et c’est seulement en ton absence qu’ils se rendent compte que c’est bien toi qui mène la cadence.
+Virgule, ta lutte est juste. Tu te bats sans relâche pour faire exister les mots, pour créer et recréer du sens. Tu danses en arrière de la scène pour mettre en valeur la langue, les idées, les énumérations. 
+Tu danses en arrière de la scène, alors, certains oublient ta présence, te prennent pour acquise. Et c’est seulement en ton absence qu’ils se rendent compte que c’est bien toi qui mène la cadence.
 
 Virgule est le vrai héros. Virgule est de celles qui se cachent dans l’ombre de ceux qu’elles font briller. Virgule est de celles qui mènent les révolutions discrètement jusqu’à l’explosion. Virgule est de celles dont le soutient est infaillible au point ou il est omis.
 
