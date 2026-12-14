@@ -24,24 +24,21 @@ body{
 
 @page {
     margin: 10mm 10mm 10mm 10mm;
-
+    size: var(--width) var(--height);
+    margin: var(--margin-y) 0 calc(var(--band-height) + var(--band-gap) + var(--band-lift)) 0;
+    margin: 10mm;
     @right-top{
         content: var(--article-date);
         font-size: 8pt;
         font-family: "azeret italic";
         writing-mode: vertical-rl;
-        margin-top: -85%;
-        margin-left: 20%;
-        margin-right: 20%;
     }
-    /* @right-middle{
+    @right-middle{
         content: var(--article-author);
         font-size: 8pt;
         font-family: "azeret italic";
         writing-mode: vertical-rl;
-        margin-left: 20%;
-        margin-right: 20%;
-    } */
+    }
 }
 /* .author {
     font-size: 5pt;
@@ -85,7 +82,7 @@ h1 {
 
 h2 {
     font-family: "bbbsprat3";
-    font-size: 20pt;
+    font-size: 15pt;
     color: black;
     text-align: right;
     margin-right: 2%;
