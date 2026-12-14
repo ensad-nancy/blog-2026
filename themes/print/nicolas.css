@@ -1,8 +1,8 @@
 @media print {
 
   :root {
-    --margin-x: 1.3cm;
-    --margin-y: 0.9cm;
+    --margin-x: 13mm;
+    --margin-y: 10mm;
     --width: 210mm;
     --height: 297mm;
     --band-height: 85px;  

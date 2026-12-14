@@ -1,19 +1,19 @@
 @font-face {
     font-family:"bbbsprat";
-    src: url(/articles/audrey/assets/fonts/bbb-sprat-main/webfonts/BBBSprat-ExtendedRegular.woff);
+    src: url(../../articles/audrey/assets/fonts/bbb-sprat-main/webfonts/BBBSprat-ExtendedRegular.woff2);
 }
 @font-face {
     font-family:"azeret";
-    src: url(/articles/audrey/assets/fonts/Azeret_Mono/static/AzeretMono-Light.ttf);
+    src: url(../../articles/audrey/assets/fonts/Azeret_Mono/static/AzeretMono-Light.ttf);
 }
 @font-face {
     font-family: "azeret italic";
-    src: url(/articles/audrey/assets/fonts/Azeret_Mono/static/AzeretMono-LightItalic.ttf);
+    src: url(../../articles/audrey/assets/fonts/Azeret_Mono/static/AzeretMono-LightItalic.ttf);
 }
 
 @font-face {
     font-family: "bbbsprat3";
-    src: url(/articles/audrey/assets/fonts/bbb-sprat-main/webfonts/BBBSprat-ExtendedThin.woff);
+    src: url(../../articles/audrey/assets/fonts/bbb-sprat-main/webfonts/BBBSprat-ExtendedThin.woff);
 }
 
 body{
