@@ -402,9 +402,13 @@ article table th {
 
 article p {
     line-height: inherit !important;
-    margin-bottom: var(--base-margin);
     text-indent: var(--text-indent);
     /*hyphens: auto;*/
+}
+
+article p,
+article ul {
+    margin-bottom: var(--base-margin);
 }
 
 article h1 {
@@ -610,6 +614,19 @@ article a {
 article a:hover {
     text-decoration-thickness: 1.5px !important;
     text-decoration-color: black !important;
+}
+
+article ul {
+    padding-left: var(--text-indent);
+}
+
+article ul li p {
+    margin-bottom: 0;
+    text-indent: 0;
+}
+
+article ul li::marker {
+    content: "❋  ";
 }
 
 
