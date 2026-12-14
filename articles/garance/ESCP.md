@@ -20,7 +20,7 @@ Because right now. I think I just want to stay inside.<br>
 And I think the green glow of my screen is more appealing because the glow outside is something else.<br>
 And I think I think the outside glow is. It's supposed to tell me, come on.<br>
 Come on.<br>
-You can see. You can look outside the window. You can throw the curtains to one side, open the blinds, open the big wooden board has been there for 10 years. And I think it's a sign.<br>
+You can see. You can look outside the window. You can throw the curtains to one side, open the blinds, open the big wooden board that has been there for 10 years. And I think it's a sign.<br>
 I think it tells me to go outside, to escape.<br>
 And I think.<br>
 I think I don't want to follow it.<br>
