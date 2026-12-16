@@ -4,7 +4,8 @@ $base = "articles";
 $renameContent = file_get_contents(__DIR__ . "/rename.json");
 $renames = json_decode($renameContent, true, 512, JSON_THROW_ON_ERROR);
 
-function getPseudoAndThemeName(array $renames, string $student, string $field): string{
+function getPseudoAndThemeName(array $renames, string $student, string $field): string
+{
     $studentNames = $renames[$student];
 
     $newName = $studentNames[$field] ?? null;
@@ -50,9 +51,9 @@ function parseFrontMatter($path)
 <body>
 
     <div id="title">
-        <h1>Blog des étudiant·es de l'ensad Nancy Communication</h1>
+        <h1>Blog des étudiant·es de l’ensad Nancy Communication</h1>
     </div>
-    <p>Ce blog rassemble <span>les écrits des étudiant·es</span> de 3e année du département communication de l'ensad
+    <p>Ce blog rassemble <span>les écrits des étudiant·es</span> de 3<sup>e</sup> année du département communication de l’ensad
         Nancy. Il est développé et alimenté dans le cadre d'un cours mené conjointement par Chloé Delchini et Quentin
         Astié. En cours de construction ...</p>
 
@@ -60,14 +61,14 @@ function parseFrontMatter($path)
         <legend>Changer le thème :</legend>
         <?php foreach ($students as $student): $studentSlug = htmlspecialchars($student); ?>
             <?php $themeName = getPseudoAndThemeName($renames, $student, 'theme-name'); ?>
-                <div>
-                    <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
-                        onChange="changeTheme()" checked />
-                    <label for="theme-<?= $studentSlug ?>">
-                        <?= htmlspecialchars($themeName) ?>
-                    </label>
-                </div>
-            <?php endforeach; ?>
+            <div>
+                <input id="theme-<?= $studentSlug ?>" type="radio" name="theme" value="<?= $studentSlug ?>"
+                    onChange="changeTheme()" checked />
+                <label for="theme-<?= $studentSlug ?>">
+                    <?= htmlspecialchars($themeName) ?>
+                </label>
+            </div>
+        <?php endforeach; ?>
     </div>
 
     <div id="filtres">
@@ -84,9 +85,9 @@ function parseFrontMatter($path)
             <select name="authors" id="authors">
                 <option value="all">Toustes les auteur·ices</option>
                 <?php foreach ($students as $student): ?>
-                <option value="<?= htmlspecialchars($student) ?>">
-                    <?= htmlspecialchars(getPseudoAndThemeName($renames, $student, 'pseudo')) ?>
-                </option>
+                    <option value="<?= htmlspecialchars($student) ?>">
+                        <?= htmlspecialchars(getPseudoAndThemeName($renames, $student, 'pseudo')) ?>
+                    </option>
                 <?php endforeach; ?>
             </select>
         </div>
@@ -125,37 +126,37 @@ function parseFrontMatter($path)
         });
         ?>
         <?php foreach ($allArticles as $article): ?>
-        <a href="article.php?student=<?= urlencode($article['student']) ?>&file=<?= urlencode($article['file']) ?>&date=<?= urlencode($article['date']) ?>"
-            data-author="<?= htmlspecialchars($article['student']) ?>"
-            data-date="<?= htmlspecialchars($article['date']) ?>">
-            <div>
-                <h3>
-                    <?= htmlspecialchars($article['title']) ?>
-                </h3>
-                <footer>
-                    <p><strong>Auteur·ice :</strong>
-                        <?= htmlspecialchars(getPseudoAndThemeName($renames, $article['student'], 'pseudo')) ?>
-                    </p>
-                    <p><strong>Date :</strong>
-                        <?= htmlspecialchars($article['date']) ?>
-                    </p>
-                    <?php if ($article['tags']): ?>
-                    <p><strong>Tags :</strong>
-                        <?php foreach (explode(',', $article['tags']) as $tag): ?>
-                        <?php if (isset($tag) && $tag !== ''): ?>
-                        <span class="tag">
-                            <?= htmlspecialchars(trim($tag)) ?>
-                        </span>
+            <a href="article.php?student=<?= urlencode($article['student']) ?>&file=<?= urlencode($article['file']) ?>&date=<?= urlencode($article['date']) ?>"
+                data-author="<?= htmlspecialchars($article['student']) ?>"
+                data-date="<?= htmlspecialchars($article['date']) ?>">
+                <div>
+                    <h3>
+                        <?= htmlspecialchars($article['title']) ?>
+                    </h3>
+                    <footer>
+                        <p><strong>Auteur·ice :</strong>
+                            <?= htmlspecialchars(getPseudoAndThemeName($renames, $article['student'], 'pseudo')) ?>
+                        </p>
+                        <p><strong>Date :</strong>
+                            <?= htmlspecialchars($article['date']) ?>
+                        </p>
+                        <?php if ($article['tags']): ?>
+                            <p><strong>Tags :</strong>
+                                <?php foreach (explode(',', $article['tags']) as $tag): ?>
+                                    <?php if (isset($tag) && $tag !== ''): ?>
+                                        <span class="tag">
+                                            <?= htmlspecialchars(trim($tag)) ?>
+                                        </span>
+                                    <?php endif; ?>
+                                <?php endforeach; ?>
+                            </p>
                         <?php endif; ?>
-                        <?php endforeach; ?>
-                    </p>
+                    </footer>
+                    <?php if ($article['preview']): ?>
+                        <img src="<?= htmlspecialchars($article['preview']) ?>" alt="" class="thumb">
                     <?php endif; ?>
-                </footer>
-                <?php if ($article['preview']): ?>
-                <img src="<?= htmlspecialchars($article['preview']) ?>" alt="" class="thumb">
-                <?php endif; ?>
-            </div>
-        </a>
+                </div>
+            </a>
         <?php endforeach; ?>
     </main>
 
